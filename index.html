@@ -4,1682 +4,1818 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Desi Prompt Studio | Premium AI Prompts for Indian Aesthetics</title>
-    <meta name="description" content="Ultra-premium, tested AI image prompts for Indian aesthetics — bridal couture, Bollywood retro, Holi & Diwali, royal Maharaja portraits and more. Copy-paste ready for Midjourney, Gemini, DALL·E and Leonardo.">
-    <meta property="og:title" content="Desi Prompt Studio | AI Prompts for Indian Aesthetics">
-    <meta property="og:description" content="15 signature desi categories of copy-paste ready AI prompts. Get the free 50-prompt PDF.">
-    <meta property="og:type" content="website">
-    <meta name="theme-color" content="#0a0a0a">
-
+    <meta name="description" content="Premium, copy-paste ready AI image prompts for Indian couples, business products, festivals, and royal aesthetics. Elevate your Midjourney and Gemini art.">
+    <meta name="keywords" content="ai image prompts, indian couple ai prompts, desi prompt studio, business product ai prompt, midjourney indian prompts, gemini ai art">
+    
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
-            --bg: #0a0a0a;
-            --surface: #141414;
-            --surface-2: #1b1b1b;
-            --gold: #d4af37;
-            --gold-light: #f3d77a;
-            --gold-deep: #9c7a1f;
-            --gold-gradient: linear-gradient(135deg, #f7e7a1 0%, #d4af37 40%, #b8922a 70%, #f3d77a 100%);
-            --text: #f4efe6;
-            --muted: #a39e94;
-            --line: rgba(212, 175, 55, 0.18);
-            --line-soft: rgba(255, 255, 255, 0.07);
-            --radius: 18px;
-            --ease: cubic-bezier(0.22, 1, 0.36, 1);
-            --font-head: 'Playfair Display', Georgia, serif;
-            --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
-            --container: 1220px;
+            --bg-color: #0a0a0a;
+            --surface-color: #141414;
+            --surface-light: #1f1f1f;
+            --text-primary: #f5f5f5;
+            --text-secondary: #a3a3a3;
+            --accent-gold: #d4af37;
+            --accent-gradient: linear-gradient(135deg, #d4af37 0%, #f3e5ab 100%);
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
         }
 
-        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: none; /* Custom Cursor */
+        }
 
         body {
-            background: var(--bg);
-            color: var(--text);
+            background-color: var(--bg-color);
+            color: var(--text-primary);
             font-family: var(--font-body);
-            font-weight: 300;
-            line-height: 1.7;
             overflow-x: hidden;
+            line-height: 1.6;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* Subtle film grain for cinematic depth */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 999;
-            opacity: 0.035;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        }
-
-        img { max-width: 100%; display: block; }
-        a { color: inherit; text-decoration: none; }
-        button, input { font-family: inherit; }
+        h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 600; }
+        a { text-decoration: none; color: inherit; }
         ul { list-style: none; }
 
-        ::selection { background: var(--gold); color: #0a0a0a; }
-
-        .container {
-            width: 100%;
-            max-width: var(--container);
-            margin: 0 auto;
-            padding: 0 24px;
+        /* Custom Cursor */
+        .cursor-dot, .cursor-outline {
+            position: fixed; top: 0; left: 0; transform: translate(-50%, -50%);
+            border-radius: 50%; z-index: 9999; pointer-events: none;
+        }
+        .cursor-dot { width: 6px; height: 6px; background-color: var(--accent-gold); }
+        .cursor-outline {
+            width: 40px; height: 40px; border: 1px solid rgba(212, 175, 55, 0.4);
+            transition: width 0.2s, height 0.2s, background-color 0.2s;
+        }
+        .cursor-outline.hover-active {
+            width: 60px; height: 60px; background-color: rgba(212, 175, 55, 0.1); border-color: var(--accent-gold);
         }
 
-        .gold-text {
-            background: var(--gold-gradient);
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-            color: var(--gold);
+        /* Preloader */
+        #preloader {
+            position: fixed; inset: 0; background-color: var(--bg-color); z-index: 10000;
+            display: flex; justify-content: center; align-items: center; flex-direction: column;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
         }
+        .loader-text {
+            font-family: var(--font-heading); font-size: 2rem; color: var(--accent-gold);
+            letter-spacing: 2px; margin-bottom: 20px; animation: fadeIn 1s forwards;
+        }
+        .loader-bar {
+            width: 200px; height: 2px; background: var(--surface-light); position: relative; overflow: hidden;
+        }
+        .loader-bar::after {
+            content: ''; position: absolute; left: 0; top: 0; height: 100%; width: 0;
+            background: var(--accent-gold); animation: loadBar 1.5s ease forwards;
+        }
+        @keyframes fadeIn { to { opacity: 1; } }
+        @keyframes loadBar { 0% { width: 0; } 50% { width: 70%; } 100% { width: 100%; } }
 
-        /* ---------- Buttons ---------- */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 15px 30px;
-            border-radius: 999px;
-            font-size: 0.95rem;
-            font-weight: 500;
-            letter-spacing: 0.02em;
-            cursor: pointer;
-            border: 1px solid transparent;
-            transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), background 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
-            white-space: nowrap;
-        }
-        .btn i { transition: transform 0.4s var(--ease); }
-        .btn:hover i.fa-arrow-right { transform: translateX(4px); }
-
-        .btn-gold {
-            background: var(--gold-gradient);
-            background-size: 200% 200%;
-            color: #0a0a0a;
-            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.55);
-        }
-        .btn-gold:hover {
-            transform: translateY(-3px);
-            background-position: 100% 50%;
-            box-shadow: 0 18px 40px -12px rgba(212, 175, 55, 0.75);
-        }
-
-        .btn-outline {
-            background: transparent;
-            color: var(--text);
-            border-color: rgba(212, 175, 55, 0.55);
-        }
-        .btn-outline:hover {
-            transform: translateY(-3px);
-            background: rgba(212, 175, 55, 0.08);
-            border-color: var(--gold);
-            color: var(--gold-light);
-        }
-
-        .btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible {
-            outline: 2px solid var(--gold);
-            outline-offset: 3px;
-        }
-
-        /* ---------- Section headings ---------- */
-        section { position: relative; }
-        .section { padding: 120px 0; }
-
-        .section-head {
-            text-align: center;
-            max-width: 680px;
-            margin: 0 auto 64px;
-        }
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.28em;
-            text-transform: uppercase;
-            color: var(--gold);
-            margin-bottom: 18px;
-        }
-        .eyebrow::before, .eyebrow::after {
-            content: "";
-            width: 28px;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--gold));
-        }
-        .eyebrow::after { transform: scaleX(-1); }
-
-        .section-title {
-            font-family: var(--font-head);
-            font-weight: 700;
-            font-size: clamp(2rem, 4.2vw, 3.2rem);
-            line-height: 1.15;
-            letter-spacing: -0.01em;
-            margin-bottom: 18px;
-        }
-        .section-sub { color: var(--muted); font-size: 1.02rem; }
-
-        /* ---------- Fade-up animation ---------- */
-        .fade-up {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: opacity 1s var(--ease), transform 1s var(--ease);
-            transition-delay: var(--d, 0s);
-        }
-        .fade-up.visible { opacity: 1; transform: none; }
-
-        /* ================= NAVBAR ================= */
-        .navbar {
-            position: fixed;
-            top: 0; left: 0; right: 0;
-            z-index: 100;
-            padding: 22px 0;
-            transition: padding 0.4s var(--ease), background 0.4s var(--ease), border-color 0.4s var(--ease);
-            border-bottom: 1px solid transparent;
-        }
-        .navbar.scrolled {
-            padding: 14px 0;
-            background: rgba(10, 10, 10, 0.78);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border-bottom-color: var(--line);
-        }
-        .nav-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 24px;
-        }
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-family: var(--font-head);
-            font-size: 1.35rem;
-            font-weight: 700;
-            letter-spacing: 0.01em;
-            z-index: 102;
-        }
-        .logo-icon {
-            width: 42px; height: 42px;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            background: var(--gold-gradient);
-            color: #0a0a0a;
-            font-size: 1.05rem;
-            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.12), 0 8px 24px -8px rgba(212, 175, 55, 0.7);
-        }
-        .logo span em { font-style: normal; color: var(--gold); }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 38px;
-        }
-        .nav-links a {
-            position: relative;
-            font-size: 0.92rem;
-            font-weight: 400;
-            color: #d9d4ca;
-            transition: color 0.3s;
-            padding: 6px 0;
-        }
-        .nav-links a::after {
-            content: "";
-            position: absolute;
-            left: 0; bottom: 0;
-            width: 100%; height: 1px;
-            background: var(--gold);
-            transform: scaleX(0);
-            transform-origin: right;
-            transition: transform 0.45s var(--ease);
-        }
-        .nav-links a:hover, .nav-links a.active { color: var(--gold-light); }
-        .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); transform-origin: left; }
-
-        .nav-cta { padding: 12px 24px; font-size: 0.88rem; }
-        .nav-mobile-cta { display: none; }
-
-        .hamburger {
-            display: none;
-            width: 46px; height: 46px;
-            border-radius: 50%;
-            border: 1px solid var(--line);
-            background: rgba(20, 20, 20, 0.7);
-            cursor: pointer;
-            position: relative;
-            z-index: 102;
-        }
-        .hamburger span {
-            position: absolute;
-            left: 50%;
-            width: 20px; height: 1.5px;
-            background: var(--gold);
-            border-radius: 2px;
-            transform: translateX(-50%);
-            transition: transform 0.4s var(--ease), opacity 0.3s, top 0.4s var(--ease);
-        }
-        .hamburger span:nth-child(1) { top: 16px; }
-        .hamburger span:nth-child(2) { top: 22px; }
-        .hamburger span:nth-child(3) { top: 28px; }
-        .hamburger.open span:nth-child(1) { top: 22px; transform: translateX(-50%) rotate(45deg); }
-        .hamburger.open span:nth-child(2) { opacity: 0; }
-        .hamburger.open span:nth-child(3) { top: 22px; transform: translateX(-50%) rotate(-45deg); }
-
-        /* ================= HERO ================= */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 150px 0 100px;
-            overflow: hidden;
-        }
-        .hero::before {
-            content: "";
-            position: absolute;
-            width: 900px; height: 900px;
-            right: -300px; top: -200px;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.14) 0%, transparent 60%);
-            pointer-events: none;
-        }
-        .hero::after {
-            content: "";
-            position: absolute;
-            width: 600px; height: 600px;
-            left: -250px; bottom: -250px;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.07) 0%, transparent 65%);
-            pointer-events: none;
-        }
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            align-items: center;
-            gap: 70px;
-            position: relative;
-            z-index: 1;
-        }
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 7px 16px 7px 7px;
-            border-radius: 999px;
-            border: 1px solid var(--line);
-            background: rgba(20, 20, 20, 0.8);
-            font-size: 0.82rem;
-            color: #d9d4ca;
-            margin-bottom: 28px;
-        }
-        .badge b {
-            background: var(--gold-gradient);
-            color: #0a0a0a;
-            font-weight: 600;
-            font-size: 0.7rem;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            padding: 4px 11px;
-            border-radius: 999px;
-        }
-        .hero h1 {
-            font-family: var(--font-head);
-            font-weight: 700;
-            font-size: clamp(2.6rem, 6vw, 5rem);
-            line-height: 1.05;
-            letter-spacing: -0.02em;
-            margin-bottom: 26px;
-        }
-        .hero h1 .gold-text { font-style: italic; font-weight: 600; }
-        .hero-sub {
-            font-size: 1.08rem;
-            color: var(--muted);
-            max-width: 540px;
-            margin-bottom: 40px;
-        }
-        .hero-btns { display: flex; flex-wrap: wrap; gap: 16px; }
-
-        .hero-stats {
-            display: flex;
-            gap: 44px;
-            margin-top: 56px;
-            padding-top: 32px;
-            border-top: 1px solid var(--line-soft);
-            max-width: 520px;
-        }
-        .hero-stats strong {
-            display: block;
-            font-family: var(--font-head);
-            font-size: 1.9rem;
-            font-weight: 700;
-            color: var(--gold);
-            line-height: 1.1;
-        }
-        .hero-stats span { font-size: 0.82rem; color: var(--muted); letter-spacing: 0.04em; }
-
-        .hero-visual {
-            position: relative;
-            display: flex;
-            justify-content: center;
-        }
-        .arch {
-            position: relative;
-            width: min(440px, 100%);
-            aspect-ratio: 4 / 5.3;
-            border-radius: 999px 999px 28px 28px;
-            padding: 10px;
-            background: linear-gradient(160deg, rgba(243, 215, 122, 0.9), rgba(212, 175, 55, 0.15) 40%, rgba(212, 175, 55, 0.6));
-            box-shadow: 0 40px 120px -30px rgba(212, 175, 55, 0.35);
-        }
-        .arch::before {
-            content: "";
-            position: absolute;
-            inset: -22px;
-            border-radius: 999px 999px 40px 40px;
-            border: 1px dashed rgba(212, 175, 55, 0.3);
-            pointer-events: none;
-            animation: breathe 6s ease-in-out infinite;
-        }
-        .arch-inner {
-            width: 100%; height: 100%;
-            border-radius: 999px 999px 20px 20px;
-            overflow: hidden;
-            background: var(--surface);
-            position: relative;
-        }
-        .arch-inner img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            object-position: center top;
-            transform: scale(1.04);
-            transition: transform 1.6s var(--ease);
-        }
-        .arch:hover .arch-inner img { transform: scale(1.1); }
-        .arch-inner::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, transparent 55%, rgba(10, 10, 10, 0.65));
-        }
-
-        .glass-box {
-            position: absolute;
-            left: -60px;
-            bottom: 70px;
-            width: 290px;
-            padding: 18px 20px;
-            border-radius: 18px;
-            background: rgba(20, 20, 20, 0.55);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            backdrop-filter: blur(20px) saturate(140%);
-            -webkit-backdrop-filter: blur(20px) saturate(140%);
-            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7);
-            animation: float 5s ease-in-out infinite;
-            z-index: 3;
-        }
-        .glass-top {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 14px;
-        }
-        .glass-icon {
-            width: 38px; height: 38px;
-            border-radius: 12px;
-            display: grid;
-            place-items: center;
-            background: rgba(212, 175, 55, 0.15);
-            color: var(--gold);
-            flex-shrink: 0;
-        }
-        .glass-icon i { animation: spin 3s linear infinite; }
-        .glass-top small { display: block; font-size: 0.7rem; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
-        .glass-top p { font-size: 0.9rem; font-weight: 500; color: var(--text); line-height: 1.35; }
-        .glass-top p .dots::after { content: ""; animation: dots 1.6s steps(4) infinite; }
-        .progress {
-            height: 5px;
-            border-radius: 99px;
-            background: rgba(255, 255, 255, 0.08);
-            overflow: hidden;
-        }
-        .progress span {
-            display: block;
-            height: 100%;
-            width: 30%;
-            border-radius: 99px;
-            background: var(--gold-gradient);
-            animation: progress 4s var(--ease) infinite;
-        }
-        .glass-meta {
-            display: flex;
-            justify-content: space-between;
-            margin-top: 10px;
-            font-size: 0.72rem;
-            color: var(--muted);
-        }
-        .glass-meta b { color: var(--gold-light); font-weight: 500; }
-
-        .chip-float {
-            position: absolute;
-            top: 60px;
-            right: -10px;
-            padding: 10px 16px;
-            border-radius: 999px;
-            background: rgba(10, 10, 10, 0.75);
-            border: 1px solid var(--line);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            font-size: 0.78rem;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            animation: float 6s ease-in-out infinite reverse;
-            z-index: 3;
-        }
-        .chip-float i { color: var(--gold); }
-
-        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-        @keyframes breathe { 0%, 100% { opacity: 0.5; transform: scale(1); } 50% { opacity: 1; transform: scale(1.015); } }
-        @keyframes spin { to { transform: rotate(360deg); } }
-        @keyframes progress { 0% { width: 8%; } 70% { width: 92%; } 100% { width: 92%; } }
-        @keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
-
-        /* ================= MARQUEE ================= */
-        .marquee {
-            border-top: 1px solid var(--line);
-            border-bottom: 1px solid var(--line);
-            background: linear-gradient(90deg, #0f0d08, #15120a, #0f0d08);
-            padding: 26px 0;
-            overflow: hidden;
-            position: relative;
-        }
-        .marquee::before, .marquee::after {
-            content: "";
-            position: absolute;
-            top: 0; bottom: 0;
-            width: 140px;
-            z-index: 2;
-            pointer-events: none;
-        }
-        .marquee::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
-        .marquee::after { right: 0; background: linear-gradient(-90deg, var(--bg), transparent); }
-        .marquee-track {
-            display: flex;
-            width: max-content;
-            animation: marquee 38s linear infinite;
-        }
-        .marquee:hover .marquee-track { animation-play-state: paused; }
-        .marquee-group { display: flex; align-items: center; flex-shrink: 0; }
-        .marquee-item {
-            font-family: var(--font-head);
-            font-size: clamp(1.3rem, 2.4vw, 1.9rem);
-            font-style: italic;
-            font-weight: 500;
-            color: #e9e2d2;
-            white-space: nowrap;
-            padding: 0 30px;
-        }
-        .marquee-item:nth-child(4n+1) { color: var(--gold); }
-        .marquee-sep { color: var(--gold); font-size: 0.9rem; opacity: 0.8; }
-        @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-        /* ================= CATEGORIES ================= */
-        .cat-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-        }
-        .cat-card {
-            position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line-soft);
-            border-radius: var(--radius);
-            padding: 34px 30px 32px;
-            overflow: hidden;
-            transition: transform 0.5s var(--ease), border-color 0.5s var(--ease), box-shadow 0.5s var(--ease), opacity 1s var(--ease);
-            isolation: isolate;
-        }
-        .cat-card::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(212, 175, 55, 0.12), transparent 45%);
-            opacity: 0;
-            transition: opacity 0.5s;
-            z-index: -1;
-        }
-        .cat-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(212, 175, 55, 0.45);
-            box-shadow: 0 30px 60px -30px rgba(212, 175, 55, 0.35);
-        }
-        .cat-card:hover::before { opacity: 1; }
-        .cat-num {
-            position: absolute;
-            top: 24px; right: 26px;
-            font-family: var(--font-head);
-            font-size: 0.95rem;
-            color: rgba(212, 175, 55, 0.35);
-            font-style: italic;
-        }
-        .cat-icon {
-            width: 58px; height: 58px;
-            border-radius: 16px;
-            display: grid;
-            place-items: center;
-            font-size: 1.35rem;
-            color: var(--gold);
-            background: linear-gradient(145deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.03));
-            border: 1px solid rgba(212, 175, 55, 0.25);
-            margin-bottom: 24px;
-            transition: transform 0.5s var(--ease), background 0.5s, color 0.5s;
-        }
-        .cat-card:hover .cat-icon {
-            transform: rotate(-6deg) scale(1.06);
-            background: var(--gold-gradient);
-            color: #0a0a0a;
-        }
-        .cat-card h3 {
-            font-family: var(--font-head);
-            font-size: 1.32rem;
-            font-weight: 600;
-            margin-bottom: 10px;
-            line-height: 1.3;
-        }
-        .cat-card p { color: var(--muted); font-size: 0.92rem; }
-        .cat-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-top: 20px;
-            font-size: 0.82rem;
-            font-weight: 500;
-            letter-spacing: 0.06em;
-            color: var(--gold);
-            text-transform: uppercase;
-        }
-        .cat-link i { transition: transform 0.4s var(--ease); font-size: 0.75rem; }
-        .cat-card:hover .cat-link i { transform: translateX(5px); }
-
-        /* ================= FEATURED ================= */
-        .featured { background: linear-gradient(180deg, var(--bg), #0e0d0a 50%, var(--bg)); }
-        .feat-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 26px;
-        }
-        .prompt-card {
-            background: var(--surface);
-            border: 1px solid var(--line-soft);
-            border-radius: 22px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            transition: transform 0.5s var(--ease), border-color 0.5s, box-shadow 0.5s var(--ease), opacity 1s var(--ease);
-        }
-        .prompt-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(212, 175, 55, 0.4);
-            box-shadow: 0 40px 80px -40px rgba(212, 175, 55, 0.4);
-        }
-        .prompt-media {
-            position: relative;
-            aspect-ratio: 4 / 3.4;
-            overflow: hidden;
-        }
-        .prompt-media img {
-            width: 100%; height: 100%;
-            object-fit: cover;
-            transition: transform 1.2s var(--ease);
-        }
-        .prompt-card:hover .prompt-media img { transform: scale(1.07); }
-        .prompt-media::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, rgba(10, 10, 10, 0.1) 40%, rgba(20, 20, 20, 1));
-        }
-        .tool-tag {
-            position: absolute;
-            top: 16px; left: 16px;
-            z-index: 2;
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            padding: 7px 14px;
-            border-radius: 999px;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            background: rgba(10, 10, 10, 0.65);
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            color: var(--gold-light);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-        .prompt-ratio {
-            position: absolute;
-            top: 16px; right: 16px;
-            z-index: 2;
-            padding: 7px 12px;
-            border-radius: 999px;
-            font-size: 0.72rem;
-            background: rgba(10, 10, 10, 0.65);
-            color: #ddd;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-        .prompt-body {
-            padding: 4px 26px 26px;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-            margin-top: -30px;
-            position: relative;
-            z-index: 2;
-        }
-        .prompt-body h3 {
-            font-family: var(--font-head);
-            font-size: 1.45rem;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-        .prompt-cat {
-            font-size: 0.78rem;
-            color: var(--gold);
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-        }
-        .code-box {
-            position: relative;
-            background: #0b0b0b;
-            border: 1px solid rgba(212, 175, 55, 0.18);
-            border-radius: 14px;
-            padding: 46px 18px 18px;
-            flex: 1;
-        }
-        .code-head {
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 9px 10px 9px 16px;
-            border-bottom: 1px solid var(--line-soft);
-        }
-        .code-dots { display: flex; gap: 6px; }
-        .code-dots i { width: 8px; height: 8px; border-radius: 50%; background: #2a2a2a; display: block; }
-        .code-dots i:first-child { background: var(--gold); }
-        .copy-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            padding: 6px 13px;
-            border-radius: 8px;
-            border: 1px solid rgba(212, 175, 55, 0.35);
-            background: rgba(212, 175, 55, 0.08);
-            color: var(--gold-light);
-            font-size: 0.76rem;
-            font-weight: 500;
-            cursor: pointer;
-            transition: background 0.3s, color 0.3s, border-color 0.3s;
-        }
-        .copy-btn:hover { background: var(--gold); color: #0a0a0a; border-color: var(--gold); }
-        .copy-btn.copied { background: #1f3b24; border-color: #3f8a4f; color: #a6f0b5; }
-        .code-box code {
-            display: block;
-            font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
-            font-size: 0.8rem;
-            line-height: 1.75;
-            color: #cfc8b8;
-            white-space: pre-wrap;
-            word-break: break-word;
-            max-height: 170px;
-            overflow-y: auto;
-            padding-right: 4px;
-            scrollbar-width: thin;
-            scrollbar-color: rgba(212, 175, 55, 0.4) transparent;
-        }
-        .code-box code .hl { color: var(--gold-light); }
-
-        .feat-cta { text-align: center; margin-top: 56px; }
-
-        /* ================= HOW TO USE ================= */
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 26px;
-            position: relative;
-        }
-        .steps::before {
-            content: "";
-            position: absolute;
-            top: 58px;
-            left: 16%; right: 16%;
-            height: 1px;
-            background: repeating-linear-gradient(90deg, rgba(212, 175, 55, 0.5) 0 8px, transparent 8px 16px);
-            z-index: 0;
-        }
-        .step {
-            position: relative;
-            text-align: center;
-            padding: 0 18px;
-            z-index: 1;
-        }
-        .step-icon {
-            position: relative;
-            width: 116px; height: 116px;
-            margin: 0 auto 30px;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            font-size: 2rem;
-            color: var(--gold);
-            background: radial-gradient(circle at 30% 25%, #222, var(--surface) 70%);
-            border: 1px solid rgba(212, 175, 55, 0.35);
-            box-shadow: 0 0 0 10px var(--bg), 0 20px 50px -20px rgba(212, 175, 55, 0.45);
-            transition: transform 0.5s var(--ease), box-shadow 0.5s;
-        }
-        .step:hover .step-icon { transform: translateY(-6px); box-shadow: 0 0 0 10px var(--bg), 0 30px 60px -18px rgba(212, 175, 55, 0.7); }
-        .step-num {
-            position: absolute;
-            top: -4px; right: -4px;
-            width: 36px; height: 36px;
-            border-radius: 50%;
-            background: var(--gold-gradient);
-            color: #0a0a0a;
-            font-family: var(--font-head);
-            font-weight: 700;
-            font-size: 1rem;
-            display: grid;
-            place-items: center;
-        }
-        .step h3 {
-            font-family: var(--font-head);
-            font-size: 1.6rem;
-            font-weight: 600;
-            margin-bottom: 10px;
-        }
-        .step p { color: var(--muted); font-size: 0.95rem; max-width: 300px; margin: 0 auto; }
-
-        /* ================= NEWSLETTER / PDF ================= */
-        .pdf-box {
-            position: relative;
-            border-radius: 30px;
-            padding: 80px 70px;
-            background:
-                radial-gradient(600px circle at 0% 0%, rgba(212, 175, 55, 0.16), transparent 55%),
-                radial-gradient(500px circle at 100% 100%, rgba(212, 175, 55, 0.12), transparent 55%),
-                var(--surface);
-            border: 1px solid rgba(212, 175, 55, 0.4);
-            box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.08), 0 0 80px -10px rgba(212, 175, 55, 0.28), inset 0 0 60px -30px rgba(212, 175, 55, 0.35);
-            overflow: hidden;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-        .pdf-box::before {
-            content: "";
-            position: absolute;
-            inset: -2px;
-            border-radius: 30px;
-            padding: 1px;
-            background: conic-gradient(from var(--angle, 0deg), transparent 0%, var(--gold-light) 10%, transparent 22%);
-            -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-            -webkit-mask-composite: xor;
-            mask-composite: exclude;
-            animation: rotate 6s linear infinite;
-            pointer-events: none;
-        }
-        @property --angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
-        @keyframes rotate { to { --angle: 360deg; } }
-
-        .pdf-mandala {
-            position: absolute;
-            right: -120px; top: -120px;
-            font-size: 22rem;
-            color: rgba(212, 175, 55, 0.04);
-            pointer-events: none;
-            animation: spin 80s linear infinite;
-        }
-        .pdf-content { position: relative; z-index: 1; }
-        .pdf-content .eyebrow::before { display: none; }
-        .pdf-content h2 {
-            font-family: var(--font-head);
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 700;
-            line-height: 1.12;
-            margin-bottom: 18px;
-        }
-        .pdf-content > p { color: var(--muted); margin-bottom: 26px; }
-        .pdf-perks { display: grid; gap: 12px; }
-        .pdf-perks li { display: flex; align-items: center; gap: 12px; font-size: 0.95rem; color: #ddd6c8; }
-        .pdf-perks i {
-            width: 24px; height: 24px;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            font-size: 0.65rem;
-            background: rgba(212, 175, 55, 0.15);
-            color: var(--gold);
-            flex-shrink: 0;
-        }
-
-        .pdf-form {
-            position: relative;
-            z-index: 1;
-            background: rgba(10, 10, 10, 0.6);
-            border: 1px solid var(--line-soft);
-            border-radius: 22px;
-            padding: 36px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-        }
-        .form-group { margin-bottom: 18px; }
-        .form-group label {
-            display: block;
-            font-size: 0.78rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--muted);
-            margin-bottom: 8px;
-        }
-        .input-wrap { position: relative; }
-        .input-wrap i {
-            position: absolute;
-            left: 18px; top: 50%;
-            transform: translateY(-50%);
-            color: rgba(212, 175, 55, 0.7);
-            font-size: 0.9rem;
-            pointer-events: none;
-        }
-        .input-wrap input {
-            width: 100%;
-            padding: 16px 18px 16px 48px;
-            border-radius: 14px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: #0d0d0d;
-            color: var(--text);
-            font-size: 0.95rem;
-            transition: border-color 0.3s, box-shadow 0.3s;
-        }
-        .input-wrap input::placeholder { color: #5f5b54; }
-        .input-wrap input:focus {
-            outline: none;
-            border-color: var(--gold);
-            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.12);
-        }
-        .input-wrap input.invalid { border-color: #c0574a; }
-        .pdf-form .btn { width: 100%; margin-top: 8px; padding: 17px; font-size: 1rem; }
-        .form-note {
-            margin-top: 16px;
-            font-size: 0.78rem;
-            color: #77726a;
-            text-align: center;
-        }
-        .form-note i { color: var(--gold); margin-right: 5px; }
-        .form-msg {
-            display: none;
-            margin-top: 16px;
-            padding: 14px 16px;
-            border-radius: 12px;
-            font-size: 0.9rem;
-            text-align: center;
-        }
-        .form-msg.show { display: block; animation: pop 0.5s var(--ease); }
-        .form-msg.success { background: rgba(212, 175, 55, 0.1); border: 1px solid rgba(212, 175, 55, 0.4); color: var(--gold-light); }
-        .form-msg.error { background: rgba(192, 87, 74, 0.1); border: 1px solid rgba(192, 87, 74, 0.4); color: #f0a69c; }
-        @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-
-        /* ================= FOOTER ================= */
-        .footer {
-            border-top: 1px solid var(--line);
-            background: #070707;
-            padding: 90px 0 0;
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
-            gap: 50px;
-            padding-bottom: 64px;
-        }
-        .footer-brand p { color: var(--muted); font-size: 0.92rem; margin: 22px 0 26px; max-width: 320px; }
-        .socials { display: flex; gap: 12px; }
-        .socials a {
-            width: 42px; height: 42px;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            border: 1px solid var(--line);
-            color: var(--gold);
-            transition: background 0.3s, color 0.3s, transform 0.4s var(--ease);
-        }
-        .socials a:hover { background: var(--gold); color: #0a0a0a; transform: translateY(-3px); }
-        .footer h4 {
-            font-family: var(--font-head);
-            font-size: 1.15rem;
-            font-weight: 600;
-            margin-bottom: 22px;
-            color: var(--text);
-        }
-        .footer-links li { margin-bottom: 12px; }
-        .footer-links a {
-            color: var(--muted);
-            font-size: 0.92rem;
-            transition: color 0.3s, padding-left 0.3s var(--ease);
-        }
-        .footer-links a:hover { color: var(--gold-light); padding-left: 6px; }
-        .contact-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 14px;
-            margin-bottom: 18px;
-        }
-        .contact-item i {
-            width: 38px; height: 38px;
-            border-radius: 12px;
-            display: grid;
-            place-items: center;
-            background: rgba(212, 175, 55, 0.1);
-            color: var(--gold);
-            flex-shrink: 0;
-        }
-        .contact-item small { display: block; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #6f6a62; }
-        .contact-item a { font-size: 0.92rem; color: #ddd6c8; word-break: break-all; transition: color 0.3s; }
-        .contact-item a:hover { color: var(--gold-light); }
-        .footer-bottom {
-            border-top: 1px solid var(--line-soft);
-            padding: 26px 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
-            flex-wrap: wrap;
-            font-size: 0.85rem;
-            color: #77726a;
-        }
-        .footer-bottom span i { color: var(--gold); }
-
-        .back-top {
-            position: fixed;
-            right: 24px; bottom: 24px;
-            width: 50px; height: 50px;
-            border-radius: 50%;
-            border: none;
-            background: var(--gold-gradient);
-            color: #0a0a0a;
-            cursor: pointer;
-            box-shadow: 0 12px 30px -10px rgba(212, 175, 55, 0.7);
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(20px);
-            transition: opacity 0.4s, transform 0.4s var(--ease), visibility 0.4s;
-            z-index: 90;
-        }
-        .back-top.show { opacity: 1; visibility: visible; transform: none; }
-
-        .toast {
-            position: fixed;
-            left: 50%; bottom: 30px;
-            transform: translate(-50%, 30px);
-            padding: 14px 22px;
-            border-radius: 999px;
-            background: rgba(20, 20, 20, 0.92);
-            border: 1px solid rgba(212, 175, 55, 0.5);
-            color: var(--gold-light);
-            font-size: 0.88rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.4s, transform 0.4s var(--ease);
-            z-index: 200;
-        }
-        .toast.show { opacity: 1; transform: translate(-50%, 0); }
-
-        /* ================= RESPONSIVE ================= */
-        @media (max-width: 1100px) {
-            .nav-links { gap: 26px; }
-            .glass-box { left: -20px; }
-            .pdf-box { padding: 64px 48px; gap: 44px; }
-        }
-
-        @media (max-width: 991px) {
-            .section { padding: 96px 0; }
-            .hamburger { display: block; }
-            .nav-cta { display: none; }
-
-            .nav-links {
-                position: fixed;
-                inset: 0;
-                flex-direction: column;
-                justify-content: center;
-                gap: 26px;
-                background: rgba(8, 8, 8, 0.97);
-                backdrop-filter: blur(20px);
-                -webkit-backdrop-filter: blur(20px);
-                opacity: 0;
-                visibility: hidden;
-                transition: opacity 0.45s var(--ease), visibility 0.45s;
-                z-index: 101;
-            }
-            .nav-links.open { opacity: 1; visibility: visible; }
-            .nav-links li {
-                opacity: 0;
-                transform: translateY(20px);
-                transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
-            }
-            .nav-links.open li { opacity: 1; transform: none; }
-            .nav-links.open li:nth-child(1) { transition-delay: 0.05s; }
-            .nav-links.open li:nth-child(2) { transition-delay: 0.1s; }
-            .nav-links.open li:nth-child(3) { transition-delay: 0.15s; }
-            .nav-links.open li:nth-child(4) { transition-delay: 0.2s; }
-            .nav-links.open li:nth-child(5) { transition-delay: 0.25s; }
-            .nav-links.open li:nth-child(6) { transition-delay: 0.3s; }
-            .nav-links a { font-family: var(--font-head); font-size: 2rem; font-weight: 500; }
-            .nav-mobile-cta { display: block; margin-top: 12px; }
-            .nav-mobile-cta a.btn { font-family: var(--font-body); font-size: 1rem; }
-            .nav-mobile-cta a.btn::after { display: none; }
-
-            .hero { padding: 130px 0 80px; min-height: auto; }
-            .hero-grid { grid-template-columns: 1fr; gap: 80px; }
-            .hero-content { text-align: center; }
-            .hero-sub { margin-left: auto; margin-right: auto; }
-            .hero-btns { justify-content: center; }
-            .hero-stats { margin-left: auto; margin-right: auto; justify-content: center; }
-            .glass-box { left: 0; }
-
-            .cat-grid { grid-template-columns: repeat(2, 1fr); }
-            .feat-grid { grid-template-columns: repeat(2, 1fr); }
-            .feat-grid .prompt-card:last-child { grid-column: 1 / -1; max-width: 560px; justify-self: center; width: 100%; }
-
-            .steps { grid-template-columns: 1fr; gap: 56px; }
-            .steps::before {
-                top: 58px; bottom: 120px;
-                left: 50%; right: auto;
-                width: 1px; height: auto;
-                background: repeating-linear-gradient(180deg, rgba(212, 175, 55, 0.5) 0 8px, transparent 8px 16px);
-            }
-            .step { background: var(--bg); padding: 10px 18px; }
-
-            .pdf-box { grid-template-columns: 1fr; padding: 56px 40px; }
-            .pdf-content { text-align: center; }
-            .pdf-content .eyebrow::after { display: none; }
-            .pdf-perks { justify-content: center; }
-
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 44px; }
-        }
-
-        @media (max-width: 640px) {
-            .container { padding: 0 20px; }
-            .section { padding: 80px 0; }
-            .section-head { margin-bottom: 46px; }
-            .logo { font-size: 1.12rem; gap: 10px; }
-            .logo-icon { width: 38px; height: 38px; font-size: 0.95rem; }
-
-            .hero { padding: 120px 0 70px; }
-            .hero-btns { flex-direction: column; }
-            .hero-btns .btn { width: 100%; }
-            .hero-stats { gap: 26px; }
-            .hero-stats strong { font-size: 1.5rem; }
-            .arch { width: 86%; }
-            .arch::before { inset: -14px; }
-            .glass-box { left: 50%; transform: translateX(-50%); bottom: -30px; width: 88%; animation: none; }
-            .chip-float { right: 0; top: 30px; font-size: 0.72rem; }
-
-            .marquee { padding: 20px 0; }
-            .marquee::before, .marquee::after { width: 50px; }
-
-            .cat-grid, .feat-grid { grid-template-columns: 1fr; }
-            .feat-grid .prompt-card:last-child { max-width: none; }
-            .cat-card { padding: 28px 24px; }
-
-            .pdf-box { padding: 44px 22px; border-radius: 24px; }
-            .pdf-box::before { border-radius: 24px; }
-            .pdf-form { padding: 26px 20px; }
-            .pdf-perks { justify-content: start; text-align: left; }
-
-            .footer { padding-top: 70px; }
-            .footer-grid { grid-template-columns: 1fr; gap: 38px; }
-            .footer-bottom { flex-direction: column; text-align: center; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-            html { scroll-behavior: auto; }
-            .fade-up { opacity: 1; transform: none; }
+        /* Mobile Hide Cursor */
+        @media (max-width: 768px) {
+            * { cursor: auto !important; }
+            .cursor-dot, .cursor-outline { display: none; }
         }
     </style>
 </head>
 <body>
 
-    <!-- ================= NAVBAR ================= -->
-    <header class="navbar" id="navbar">
-        <div class="container nav-inner">
-            <a href="#home" class="logo" aria-label="Desi Prompt Studio home">
-                <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
-                <span>Desi Prompt <em>Studio</em></span>
-            </a>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
 
-            <nav aria-label="Primary">
-                <ul class="nav-links" id="navLinks">
-                    <li><a href="#home" class="active">Home</a></li>
-                    <li><a href="#categories">Categories</a></li>
-                    <li><a href="#featured">Featured</a></li>
-                    <li><a href="#how-to-use">How to Use</a></li>
-                    <li><a href="#free-pdf">Free PDF</a></li>
-                    <li class="nav-mobile-cta"><a href="#featured" class="btn btn-gold">Get Prompts <i class="fa-solid fa-arrow-right"></i></a></li>
-                </ul>
-            </nav>
+    <div id="preloader">
+        <div class="loader-text">Desi Prompt Studio</div>
+        <div class="loader-bar"></div>
+    </div>
 
-            <a href="#featured" class="btn btn-gold nav-cta">Get Prompts <i class="fa-solid fa-arrow-right"></i></a>
+    <!-- Navbar -->
+<header id="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Desi<span>Prompt</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#categories" class="nav-link">Categories</a>
+            <a href="#featured" class="nav-link">Featured</a>
+            <a href="#how-to" class="nav-link">How to Use</a>
+            <a href="#newsletter" class="nav-link">Free PDF</a>
+        </nav>
+        <a href="#categories" class="cta-btn-nav">Get Prompts <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+    </div>
+</header>
 
-            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-                <span></span><span></span><span></span>
+<!-- Mobile Menu -->
+<div class="mobile-menu-overlay">
+    <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#categories" class="mobile-link">Categories</a>
+    <a href="#featured" class="mobile-link">Featured</a>
+    <a href="#how-to" class="mobile-link">How to Use</a>
+    <a href="#newsletter" class="mobile-link">Free PDF</a>
+</div>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-glow"></div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="badge"><span class="dot"></span> Festive Holi & Diwali prompt drop is live</div>
+            <h1 class="hero-title">
+                Create<br>
+                Stunning<br>
+                <span class="gradient-text">Indian Aesthetics</span><br>
+                with AI
+            </h1>
+            <p class="hero-subtitle">
+                Premium, copy-paste prompts crafted for <strong>Midjourney, Gemini, ChatGPT & Leonardo</strong> — from cinematic desi couples and royal Maharajas to bridal couture and Bollywood posters. No guesswork, just jaw-dropping results.
+            </p>
+            <div class="hero-actions">
+                <a href="#categories" class="btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Explore Prompts <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#newsletter" class="btn-secondary"><i class="fa-regular fa-file-pdf"></i> Free 50-Prompt PDF</a>
+            </div>
+            <div class="hero-tags">
+                <span><i class="fa-solid fa-layer-group"></i> 15 desi categories</span>
+                <span><i class="fa-regular fa-copy"></i> One-click copy</span>
+                <span><i class="fa-solid fa-earth-asia"></i> Made for Indian creators</span>
+            </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+            <div class="arch-frame">
+                <!-- Fallback image from unsplash -->
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop" alt="Indian Aesthetic AI Art">
+            </div>
+            <!-- Floating Glass UI Box -->
+            <div class="glass-ui-box">
+                <div class="ui-header">
+                    <span class="ui-dot"></span> GENERATING
+                </div>
+                <p class="ui-text">Maharaja portrait, jewelled turban, palace light, oil painting...</p>
+            </div>
+            <div class="styles-badge">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <div>
+                    <strong>15</strong>
+                    <span>Curated styles</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Marquee Section -->
+<div class="marquee-wrapper">
+    <div class="marquee-content">
+        <span>Bridal Couture</span> <span class="diamond">♦</span>
+        <span>Bollywood Retro</span> <span class="diamond">♦</span>
+        <span>Holi & Diwali</span> <span class="diamond">♦</span>
+        <span>Desi Street Style</span> <span class="diamond">♦</span>
+        <span>Royal Maharaja</span> <span class="diamond">♦</span>
+        <span>Business Products</span> <span class="diamond">♦</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Bridal Couture</span> <span class="diamond">♦</span>
+        <span>Bollywood Retro</span> <span class="diamond">♦</span>
+        <span>Holi & Diwali</span> <span class="diamond">♦</span>
+        <span>Desi Street Style</span> <span class="diamond">♦</span>
+        <span>Royal Maharaja</span> <span class="diamond">♦</span>
+        <span>Business Products</span> <span class="diamond">♦</span>
+    </div>
+</div>
+
+<style>
+    /* --- Navbar --- */
+    #navbar {
+        position: fixed; top: 0; left: 0; width: 100%; padding: 20px 5%;
+        z-index: 1000; transition: var(--transition);
+    }
+    #navbar.scrolled {
+        background: rgba(10, 10, 10, 0.9); backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding: 15px 5%;
+    }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; }
+    .logo { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .logo i { color: var(--accent-gold); }
+    .logo span { color: var(--accent-gold); }
+    
+    .nav-links { display: flex; gap: 30px; align-items: center; }
+    .nav-link { font-size: 0.9rem; font-weight: 500; color: var(--text-secondary); transition: var(--transition); }
+    .nav-link:hover, .nav-link.active { color: var(--accent-gold); }
+    
+    .cta-btn-nav {
+        background: transparent; color: var(--accent-gold); padding: 10px 20px;
+        border-radius: 30px; border: 1px solid rgba(212, 175, 55, 0.4);
+        font-weight: 500; font-size: 0.9rem; transition: var(--transition);
+    }
+    .cta-btn-nav:hover { background: var(--accent-gold); color: var(--bg-color); }
+    .mobile-menu-btn { display: none; font-size: 1.5rem; color: var(--text-primary); }
+
+    /* --- Mobile Menu --- */
+    .mobile-menu-overlay {
+        position: fixed; inset: 0; background: rgba(10, 10, 10, 0.98);
+        backdrop-filter: blur(10px); z-index: 999; display: flex; flex-direction: column;
+        justify-content: center; align-items: center; gap: 30px;
+        opacity: 0; visibility: hidden; transition: var(--transition);
+    }
+    .mobile-menu-overlay.active { opacity: 1; visibility: visible; }
+    .mobile-menu-overlay a { font-size: 1.5rem; font-family: var(--font-heading); }
+    .mobile-menu-overlay a:hover { color: var(--accent-gold); }
+    .close-menu { position: absolute; top: 30px; right: 5%; font-size: 2rem; color: var(--accent-gold); cursor: pointer; }
+
+    /* --- Hero Section --- */
+    .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 5% 60px; position: relative; overflow: hidden; }
+    .hero-glow {
+        position: absolute; top: -20%; left: -10%; width: 600px; height: 600px;
+        background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%); z-index: 0;
+    }
+    .hero-container { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; position: relative; z-index: 2; }
+    
+    .badge {
+        display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px;
+        background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 30px; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 25px;
+    }
+    .badge .dot { width: 6px; height: 6px; background: #25D366; border-radius: 50%; box-shadow: 0 0 10px #25D366; }
+    
+    .hero-title { font-size: 4.5rem; line-height: 1.05; margin-bottom: 25px; }
+    .gradient-text { background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero-subtitle { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 40px; max-width: 90%; }
+    
+    .hero-actions { display: flex; gap: 15px; margin-bottom: 40px; }
+    .btn-primary {
+        background: var(--accent-gradient); color: var(--bg-color); padding: 16px 28px;
+        border-radius: 30px; font-weight: 600; font-size: 0.95rem;
+        display: flex; align-items: center; gap: 10px; transition: var(--transition);
+    }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2); }
+    .btn-secondary {
+        background: rgba(255, 255, 255, 0.05); color: var(--text-primary); padding: 16px 28px;
+        border-radius: 30px; font-weight: 500; font-size: 0.95rem;
+        display: flex; align-items: center; gap: 10px; border: 1px solid rgba(255, 255, 255, 0.1); transition: var(--transition);
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.2); }
+
+    .hero-tags { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-secondary); }
+    .hero-tags span { display: flex; align-items: center; gap: 6px; }
+    .hero-tags i { color: var(--accent-gold); }
+
+    /* Hero Image Wrapper */
+    .hero-image-wrapper { position: relative; display: flex; justify-content: center; }
+    .arch-frame {
+        width: 100%; max-width: 450px; height: 600px;
+        border-radius: 200px 200px 20px 20px; /* Arch shape */
+        overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); position: relative;
+    }
+    .arch-frame img { width: 100%; height: 100%; object-fit: cover; }
+    
+    .glass-ui-box {
+        position: absolute; bottom: 40px; left: -30px;
+        background: rgba(20, 20, 20, 0.7); backdrop-filter: blur(15px);
+        border: 1px solid rgba(255, 255, 255, 0.1); padding: 20px;
+        border-radius: 15px; width: 280px; box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .ui-header { display: flex; align-items: center; gap: 8px; font-size: 0.7rem; font-weight: 600; color: #25D366; margin-bottom: 10px; letter-spacing: 1px; }
+    .ui-dot { width: 6px; height: 6px; background: #25D366; border-radius: 50%; }
+    .ui-text { font-family: monospace; font-size: 0.8rem; color: #ccc; line-height: 1.4; }
+    
+    .styles-badge {
+        position: absolute; top: 30px; right: -20px;
+        background: rgba(20, 20, 20, 0.8); backdrop-filter: blur(10px);
+        border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 12px;
+        padding: 12px 20px; display: flex; align-items: center; gap: 15px;
+    }
+    .styles-badge i { color: var(--accent-gold); font-size: 1.2rem; }
+    .styles-badge div { display: flex; flex-direction: column; }
+    .styles-badge strong { font-size: 1.1rem; color: var(--accent-gold); }
+    .styles-badge span { font-size: 0.7rem; color: var(--text-secondary); text-transform: uppercase; }
+
+    /* --- Marquee --- */
+    .marquee-wrapper {
+        width: 100%; overflow: hidden; background: #0a0a0a;
+        border-top: 1px solid rgba(255, 255, 255, 0.05); border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        padding: 20px 0; display: flex;
+    }
+    .marquee-content {
+        display: flex; gap: 30px; white-space: nowrap;
+        animation: scrollMarquee 20s linear infinite; align-items: center;
+    }
+    .marquee-content span { font-family: var(--font-heading); font-size: 1.2rem; font-style: italic; color: var(--text-secondary); }
+    .marquee-content .diamond { color: var(--accent-gold); font-size: 0.8rem; }
+    @keyframes scrollMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+        .hero-container { grid-template-columns: 1fr; text-align: center; }
+        .hero-title { font-size: 3.5rem; }
+        .hero-subtitle { margin: 0 auto 30px; }
+        .hero-actions { justify-content: center; flex-wrap: wrap; }
+        .hero-tags { justify-content: center; }
+        .glass-ui-box { left: 10px; bottom: 20px; width: 250px; }
+        .styles-badge { right: 10px; top: 20px; }
+    }
+    @media (max-width: 768px) {
+        .nav-links, .cta-btn-nav { display: none; }
+        .mobile-menu-btn { display: block; }
+        .hero-title { font-size: 2.8rem; }
+        .hero-actions { flex-direction: column; }
+        .arch-frame { height: 450px; }
+    }
+</style>
+
+    <!-- Categories Section -->
+<section class="categories-section" id="categories">
+    <div class="section-header reveal">
+        <span class="section-subtitle">THE COLLECTION</span>
+        <h2 class="section-title">15 Signature <span class="gradient-text">Desi Categories</span></h2>
+        <p class="section-desc">Every category is hand-tuned for authentic Indian skin tones, fabrics, light and culture — so your AI images feel real, rooted and richly cinematic.</p>
+    </div>
+
+    <div class="categories-grid">
+        <!-- 01 -->
+        <a href="prompts/indian-couple/index.html" class="category-card reveal">
+            <span class="card-number">01</span>
+            <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+            <h3>💑 Cinematic Indian Couple</h3>
+            <p>Golden-hour pre-wedding frames, monsoon romance & film-still drama.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 02 -->
+        <a href="prompts/business-products/index.html" class="category-card reveal">
+            <span class="card-number">02</span>
+            <div class="card-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+            <h3>🛍️ Business & Product Shots</h3>
+            <p>Studio-grade packshots & ad creatives for D2C brands and sellers.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 03 -->
+        <a href="prompts/sheru-bhai/index.html" class="category-card reveal">
+            <span class="card-number">03</span>
+            <div class="card-icon"><i class="fa-solid fa-masks-theater"></i></div>
+            <h3>🎭 Sheru Bhai Character</h3>
+            <p>Our swaggering desi lion mascot in consistent, meme-ready scenes.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 04 -->
+        <a href="prompts/festivals/index.html" class="category-card reveal">
+            <span class="card-number">04</span>
+            <div class="card-icon"><i class="fa-solid fa-fire"></i></div>
+            <h3>🪔 Trending Holi & Diwali</h3>
+            <p>Gulaal splashes, diya-lit portraits & festive greetings that go viral.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 05 -->
+        <a href="prompts/royal-desi/index.html" class="category-card reveal">
+            <span class="card-number">05</span>
+            <div class="card-icon"><i class="fa-solid fa-crown"></i></div>
+            <h3>👑 Royal Desi & Maharaja</h3>
+            <p>Palace interiors, jewelled turbans & regal oil-painting portraits.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 06 -->
+        <a href="prompts/casual-desi/index.html" class="category-card reveal">
+            <span class="card-number">06</span>
+            <div class="card-icon"><i class="fa-solid fa-camera"></i></div>
+            <h3>📸 Casual Desi & Street Style</h3>
+            <p>Chai-tapri candids, metro fits & effortless insta-ready looks.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 07 -->
+        <a href="prompts/ethnic-fashion/index.html" class="category-card reveal">
+            <span class="card-number">07</span>
+            <div class="card-icon"><i class="fa-solid fa-vest"></i></div>
+            <h3>👗 Ethnic Fashion & Bridal</h3>
+            <p>Banarasi silks, lehengas & couture bridal editorials.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 08 -->
+        <a href="prompts/corporate-desi/index.html" class="category-card reveal">
+            <span class="card-number">08</span>
+            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>💼 Corporate & Modern Desi</h3>
+            <p>LinkedIn headshots, founder portraits & modern indo-western power looks.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 09 -->
+        <a href="prompts/bollywood-style/index.html" class="category-card reveal">
+            <span class="card-number">09</span>
+            <div class="card-icon"><i class="fa-solid fa-film"></i></div>
+            <h3>🎬 Bollywood & Retro Poster</h3>
+            <p>Hand-painted 70s posters, filmy title cards & vintage grain.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 10 -->
+        <a href="prompts/food-culture/index.html" class="category-card reveal">
+            <span class="card-number">10</span>
+            <div class="card-icon"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>🍛 Desi Food & Culinary</h3>
+            <p>Steaming thalis, street-food close-ups & menu-worthy plating.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 11 -->
+        <a href="prompts/travel-india/index.html" class="category-card reveal">
+            <span class="card-number">11</span>
+            <div class="card-icon"><i class="fa-solid fa-train"></i></div>
+            <h3>🚂 Incredible India Travel</h3>
+            <p>Himalayan toy trains, Jaipur forts, Kerala backwaters & ghats.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 12 -->
+        <a href="prompts/artistic-abstract/index.html" class="category-card reveal">
+            <span class="card-number">12</span>
+            <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>🎨 Mandala & Abstract Fusion</h3>
+            <p>Madhubani, Gond & mandala patterns fused with modern abstract art.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 13 -->
+        <a href="prompts/desi-kids-family/index.html" class="category-card reveal">
+            <span class="card-number">13</span>
+            <div class="card-icon"><i class="fa-solid fa-children"></i></div>
+            <h3>👶 Desi Kids & Family</h3>
+            <p>Warm family portraits, festive kid shoots & nanu-dadi moments.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 14 -->
+        <a href="prompts/jewelry-accessories/index.html" class="category-card reveal">
+            <span class="card-number">14</span>
+            <div class="card-icon"><i class="fa-solid fa-gem"></i></div>
+            <h3>💍 Indian Jewelry & Accessories</h3>
+            <p>Kundan, polki & temple jewellery in luxe macro catalogue shots.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <!-- 15 -->
+        <a href="prompts/ayurveda-wellness/index.html" class="category-card reveal">
+            <span class="card-number">15</span>
+            <div class="card-icon"><i class="fa-solid fa-spa"></i></div>
+            <h3>🌿 Ayurveda & Wellness</h3>
+            <p>Herbal flat-lays, yoga at dawn & serene spa-brand visuals.</p>
+            <span class="explore-link">Explore prompts <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+    </div>
+</section>
+
+<style>
+    /* --- Categories Section --- */
+    .categories-section {
+        padding: 100px 5%;
+        background: var(--bg-color);
+        position: relative;
+        z-index: 2;
+    }
+
+    .section-header {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 60px;
+    }
+
+    .section-subtitle {
+        color: var(--accent-gold);
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+    .section-subtitle::before, .section-subtitle::after {
+        content: ''; width: 40px; height: 1px; background: rgba(212, 175, 55, 0.5);
+    }
+
+    .section-title { font-size: 3.5rem; margin-bottom: 20px; }
+    .section-desc { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; }
+
+    .categories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .category-card {
+        background: var(--surface-color);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 20px;
+        padding: 40px 30px;
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .category-card::before {
+        content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+        background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08), transparent 50%);
+        opacity: 0; transition: var(--transition); z-index: 0;
+    }
+
+    .category-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(212, 175, 55, 0.3);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.05);
+    }
+
+    .category-card:hover::before { opacity: 1; }
+
+    .card-number {
+        position: absolute; top: 25px; right: 25px;
+        font-family: monospace; font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.15); transition: var(--transition);
+    }
+    .category-card:hover .card-number { color: rgba(212, 175, 55, 0.5); }
+
+    .card-icon {
+        width: 50px; height: 50px; border-radius: 12px;
+        background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);
+        display: flex; justify-content: center; align-items: center;
+        font-size: 1.2rem; color: var(--accent-gold);
+        margin-bottom: 25px; position: relative; z-index: 1; transition: var(--transition);
+    }
+    .category-card:hover .card-icon {
+        background: rgba(212, 175, 55, 0.1); border-color: rgba(212, 175, 55, 0.3);
+        transform: scale(1.05);
+    }
+
+    .category-card h3 {
+        font-family: var(--font-body); font-size: 1.15rem; font-weight: 600;
+        margin-bottom: 12px; position: relative; z-index: 1;
+    }
+
+    .category-card p {
+        color: var(--text-secondary); font-size: 0.9rem;
+        margin-bottom: 30px; flex-grow: 1; position: relative; z-index: 1;
+        line-height: 1.5;
+    }
+
+    .explore-link {
+        display: inline-flex; align-items: center; gap: 8px;
+        color: var(--text-secondary); font-size: 0.85rem; font-weight: 500;
+        position: relative; z-index: 1; transition: var(--transition);
+    }
+    .explore-link i { font-size: 0.75rem; transition: var(--transition); }
+
+    .category-card:hover .explore-link { color: var(--accent-gold); }
+    .category-card:hover .explore-link i { transform: translateX(5px); }
+
+    /* Mobile Fix */
+    @media (max-width: 768px) {
+        .section-title { font-size: 2.2rem; }
+        .categories-grid { grid-template-columns: 1fr; gap: 20px; }
+        .category-card { padding: 30px 20px; }
+    }
+</style>
+
+<!-- Featured Prompts Section -->
+<section class="featured-section" id="featured">
+    <div class="section-header reveal">
+        <span class="section-subtitle">TRY IT NOW</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Prompts</span></h2>
+        <p class="section-desc">Three crowd favourites, free to use today. Hit copy, paste into your favourite AI tool and watch the magic happen.</p>
+    </div>
+
+    <div class="prompts-grid">
+        <!-- Prompt 1 -->
+        <div class="prompt-card reveal">
+            <div class="prompt-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop" alt="Banarasi Silk Editorial AI Prompt">
+                <div class="category-tag"><i class="fa-solid fa-vest"></i> Ethnic Fashion & Bridal</div>
+                <div class="ratio-tag">--AR 4:5</div>
+            </div>
+            <div class="prompt-content">
+                <h3>Banarasi Silk Editorial</h3>
+                
+                <div class="prompt-box">
+                    <span class="prompt-label">PROMPT</span>
+                    <p class="prompt-text" id="prompt1">Ultra-realistic editorial portrait of a graceful Indian woman wearing a royal purple Banarasi silk saree with an intricate gold zari border, black blouse, oversized temple jhumkas and a delicate maang tikka, standing against a deep crimson studio backdrop, soft Rembrandt lighting, 85mm lens at f/1.8, shallow depth of field, natural skin texture, Vogue India cover aesthetic, rich jewel tones, 8K, --ar 4:5 --style raw</p>
+                </div>
+
+                <div class="prompt-footer">
+                    <div class="tool-tags">
+                        <span>Midjourney</span>
+                        <span>Gemini</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyPrompt('prompt1', this)">
+                        <i class="fa-regular fa-copy"></i> Copy
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prompt 2 -->
+        <div class="prompt-card reveal">
+            <div class="prompt-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1626776876729-bab4369a5a5a?q=80&w=800&auto=format&fit=crop" alt="Golden Hour Desi Thali AI Prompt">
+                <div class="category-tag"><i class="fa-solid fa-bowl-food"></i> Desi Food & Culinary</div>
+                <div class="ratio-tag">--AR 4:3</div>
+            </div>
+            <div class="prompt-content">
+                <h3>Golden-Hour Desi Thali</h3>
+                
+                <div class="prompt-box">
+                    <span class="prompt-label">PROMPT</span>
+                    <p class="prompt-text" id="prompt2">Overhead food photography of a rustic North Indian feast — creamy butter chicken and paneer tikka masala in hammered copper kadai, steaming saffron basmati rice, fresh coriander leaves, a swirl of malai, warm golden-hour window light, dark walnut table, brass bowls and a glass of masala chai, gentle steam rising, Michelin-style plating, shot on Sony A7R IV, 50mm, hyper-detailed, appetizing, 4K, --ar 4:3</p>
+                </div>
+
+                <div class="prompt-footer">
+                    <div class="tool-tags">
+                        <span>ChatGPT</span>
+                        <span>Leonardo</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyPrompt('prompt2', this)">
+                        <i class="fa-regular fa-copy"></i> Copy
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prompt 3 -->
+        <div class="prompt-card reveal">
+            <div class="prompt-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=800&auto=format&fit=crop" alt="Jaipur Royal Procession AI Prompt">
+                <div class="category-tag"><i class="fa-solid fa-crown"></i> Royal Desi & Maharaja</div>
+                <div class="ratio-tag">--AR 16:9</div>
+            </div>
+            <div class="prompt-content">
+                <h3>Jaipur Royal Procession</h3>
+                
+                <div class="prompt-box">
+                    <span class="prompt-label">PROMPT</span>
+                    <p class="prompt-text" id="prompt3">Cinematic wide shot of the Hawa Mahal, Jaipur at sunrise, a young Maharaja in an ivory-and-gold sherwani with an embellished safa turban riding a decorated white Marwari horse in the foreground, pink sandstone glowing in soft haze, pigeons in flight, marigold garlands, anamorphic lens flare, perfect symmetry, teal-and-gold colour grade, ultra-detailed, film still, --ar 16:9</p>
+                </div>
+
+                <div class="prompt-footer">
+                    <div class="tool-tags">
+                        <span>Midjourney</span>
+                        <span>Gemini</span>
+                    </div>
+                    <button class="copy-btn" onclick="copyPrompt('prompt3', this)">
+                        <i class="fa-regular fa-copy"></i> Copy
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* --- Featured Prompts Section --- */
+    .featured-section {
+        padding: 100px 5%;
+        background: var(--bg-color);
+        position: relative;
+        z-index: 2;
+    }
+
+    .prompts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .prompt-card {
+        background: var(--surface-color);
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: var(--transition);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .prompt-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        border-color: rgba(212, 175, 55, 0.3);
+    }
+
+    .prompt-image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        overflow: hidden;
+    }
+
+    .prompt-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+    }
+
+    .prompt-card:hover .prompt-image-wrapper img {
+        transform: scale(1.05);
+    }
+
+    .category-tag, .ratio-tag {
+        position: absolute;
+        top: 15px;
+        background: rgba(10, 10, 10, 0.7);
+        backdrop-filter: blur(10px);
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 500;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .category-tag {
+        left: 15px;
+        color: var(--text-primary);
+    }
+
+    .ratio-tag {
+        right: 15px;
+        color: var(--accent-gold);
+        border-color: rgba(212, 175, 55, 0.3);
+    }
+
+    .prompt-content {
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+    }
+
+    .prompt-content h3 {
+        font-family: var(--font-body);
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: var(--text-primary);
+    }
+
+    .prompt-box {
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        padding: 15px;
+        position: relative;
+        margin-bottom: 20px;
+        flex-grow: 1;
+    }
+
+    .prompt-label {
+        position: absolute;
+        top: -10px;
+        left: 15px;
+        background: var(--surface-color);
+        padding: 0 8px;
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        color: var(--text-secondary);
+    }
+
+    .prompt-text {
+        font-family: monospace;
+        font-size: 0.85rem;
+        color: #b3b3b3;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 4; /* Keeps card height uniform */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .prompt-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        padding-top: 15px;
+    }
+
+    .tool-tags {
+        display: flex;
+        gap: 8px;
+    }
+
+    .tool-tags span {
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--text-secondary);
+        font-size: 0.7rem;
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-weight: 500;
+    }
+
+    .copy-btn {
+        background: transparent;
+        color: var(--accent-gold);
+        border: 1px solid rgba(212, 175, 55, 0.4);
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        transition: var(--transition);
+    }
+
+    .copy-btn:hover {
+        background: var(--accent-gold);
+        color: var(--bg-color);
+    }
+
+    .copy-btn.copied {
+        background: #25D366;
+        color: #fff;
+        border-color: #25D366;
+    }
+
+    /* Mobile Fix */
+    @media (max-width: 768px) {
+        .prompts-grid { grid-template-columns: 1fr; }
+        .prompt-image-wrapper { height: 250px; }
+    }
+</style>
+
+<script>
+    // Copy to Clipboard Functionality
+    function copyPrompt(elementId, btnElement) {
+        const promptText = document.getElementById(elementId).innerText;
+        
+        navigator.clipboard.writeText(promptText).then(() => {
+            const originalHTML = btnElement.innerHTML;
+            btnElement.innerHTML = '<i class="fa-solid fa-check"></i> Copied!';
+            btnElement.classList.add('copied');
+            
+            setTimeout(() => {
+                btnElement.innerHTML = originalHTML;
+                btnElement.classList.remove('copied');
+            }, 2000);
+        }).catch(err => {
+            console.error('Failed to copy text: ', err);
+        });
+    }
+</script>
+
+<!-- How to Use Section -->
+<section class="how-to-section" id="how-to">
+    <div class="section-header reveal">
+        <span class="section-subtitle">SIMPLE AS 1-2-3</span>
+        <h2 class="section-title">How to <span class="gradient-text">Use</span></h2>
+        <p class="section-desc">From idea to gallery-worthy image in under a minute. No design skills needed.</p>
+    </div>
+
+    <div class="steps-grid">
+        <!-- Step 1 -->
+        <div class="step-card reveal">
+            <div class="step-icon-wrapper">
+                <div class="step-icon"><i class="fa-solid fa-hand-pointer"></i></div>
+                <div class="step-number">1</div>
+            </div>
+            <h3>Choose</h3>
+            <p>Browse 15 desi categories and pick the vibe — bridal, royal, festive, food or travel.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card reveal">
+            <div class="step-icon-wrapper">
+                <div class="step-icon"><i class="fa-regular fa-copy"></i></div>
+                <div class="step-number">2</div>
+            </div>
+            <h3>Copy</h3>
+            <p>Tap the Copy button. Every prompt is pre-tuned with lighting, lens and style keywords.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card reveal">
+            <div class="step-icon-wrapper">
+                <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div class="step-number">3</div>
+            </div>
+            <h3>Generate</h3>
+            <p>Paste into Midjourney, Gemini, ChatGPT or Leonardo — tweak names, colours & enjoy.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter / Free PDF Section -->
+<section class="newsletter-section" id="newsletter">
+    <div class="newsletter-container reveal">
+        <!-- Top Glow -->
+        <div class="newsletter-glow"></div>
+        
+        <div class="pdf-badge">
+            <strong>50</strong>
+            <span>PROMPTS</span>
+        </div>
+        
+        <span class="section-subtitle" style="justify-content:center;">FREE DOWNLOAD</span>
+        <h2 class="section-title">Get the Free <span class="gradient-text">50-Prompt PDF</span></h2>
+        <p class="newsletter-desc">Our best-performing desi prompts across all 15 categories — bundled in one beautifully designed PDF, delivered straight to your inbox.</p>
+        
+        <ul class="newsletter-features">
+            <li><i class="fa-solid fa-check"></i> 50 tested prompts</li>
+            <li><i class="fa-solid fa-check"></i> Bonus styling cheat-sheet</li>
+            <li><i class="fa-solid fa-check"></i> New drops every festival</li>
+        </ul>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you! Check your email for the PDF.');">
+            <div class="input-group">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" placeholder="Your name" required>
+            </div>
+            <div class="input-group">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="you@example.com" required>
+            </div>
+            <button type="submit" class="btn-primary">
+                <i class="fa-solid fa-paper-plane"></i> Send Me the PDF
             </button>
-        </div>
-    </header>
+        </form>
+        
+        <p class="privacy-note"><i class="fa-solid fa-lock"></i> No spam, ever. Unsubscribe anytime.</p>
+    </div>
+</section>
 
-    <main>
-        <!-- ================= HERO ================= -->
-        <section class="hero" id="home">
-            <div class="container hero-grid">
-                <div class="hero-content fade-up">
-                    <div class="badge"><b>New</b> 500+ tested prompts for Midjourney &amp; Gemini</div>
-                    <h1>Create Stunning <span class="gold-text">Indian Aesthetics</span> with AI</h1>
-                    <p class="hero-sub">From royal Maharaja portraits to golden-hour bridal couture — a curated library of cinematic, copy-paste ready prompts crafted for authentic desi visuals.</p>
-                    <div class="hero-btns">
-                        <a href="#categories" class="btn btn-gold"><i class="fa-solid fa-wand-magic-sparkles"></i> Explore Prompts</a>
-                        <a href="#free-pdf" class="btn btn-outline"><i class="fa-regular fa-file-pdf"></i> Free 50-Prompt PDF</a>
-                    </div>
-                    <div class="hero-stats">
-                        <div><strong>500+</strong><span>Tested Prompts</span></div>
-                        <div><strong>15</strong><span>Desi Categories</span></div>
-                        <div><strong>5</strong><span>AI Tools</span></div>
-                    </div>
-                </div>
+<style>
+    /* --- How to Use Section --- */
+    .how-to-section {
+        padding: 100px 5%;
+        background: var(--bg-color);
+        position: relative;
+        z-index: 2;
+    }
 
-                <div class="hero-visual fade-up" style="--d: 0.2s">
-                    <div class="arch">
-                        <div class="arch-inner">
-                            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=900&auto=format&fit=crop" alt="Indian bride in a red silk saree and gold temple jewellery" fetchpriority="high">
-                        </div>
-                        <div class="chip-float"><i class="fa-solid fa-star"></i> 8K · Ultra-detailed</div>
-                        <div class="glass-box" role="status" aria-live="off">
-                            <div class="glass-top">
-                                <div class="glass-icon"><i class="fa-solid fa-spinner"></i></div>
-                                <div>
-                                    <small>AI Studio</small>
-                                    <p>Generating: Maharaja portrait<span class="dots"></span></p>
-                                </div>
-                            </div>
-                            <div class="progress"><span></span></div>
-                            <div class="glass-meta"><span>--ar 4:5 --v 6</span><b>Midjourney</b></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
 
-        <!-- ================= MARQUEE ================= -->
-        <div class="marquee" aria-label="Prompt categories">
-            <div class="marquee-track">
-                <div class="marquee-group">
-                    <span class="marquee-item">Bridal Couture</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Bollywood Retro</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Holi &amp; Diwali</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Desi Street Style</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Royal Maharaja</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Incredible India</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Mandala Fusion</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Ayurveda &amp; Wellness</span><span class="marquee-sep">✦</span>
-                </div>
-                <div class="marquee-group" aria-hidden="true">
-                    <span class="marquee-item">Bridal Couture</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Bollywood Retro</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Holi &amp; Diwali</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Desi Street Style</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Royal Maharaja</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Incredible India</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Mandala Fusion</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Ayurveda &amp; Wellness</span><span class="marquee-sep">✦</span>
-                </div>
-            </div>
-        </div>
+    .step-card {
+        background: var(--surface-color);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 20px;
+        padding: 40px 30px;
+        text-align: center;
+        transition: var(--transition);
+        position: relative;
+    }
 
-        <!-- ================= CATEGORIES ================= -->
-        <section class="section" id="categories">
-            <div class="container">
-                <div class="section-head fade-up">
-                    <span class="eyebrow">The Collection</span>
-                    <h2 class="section-title"><span class="gold-text">15</span> Signature Desi Categories</h2>
-                    <p class="section-sub">Every category is hand-curated and battle-tested across leading AI models — so you get breathtaking results on the very first try.</p>
-                </div>
+    .step-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(212, 175, 55, 0.2);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
 
-                <div class="cat-grid" id="catGrid"></div>
-            </div>
-        </section>
+    .step-icon-wrapper {
+        position: relative;
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 25px;
+    }
 
-        <!-- ================= FEATURED ================= -->
-        <section class="section featured" id="featured">
-            <div class="container">
-                <div class="section-head fade-up">
-                    <span class="eyebrow">Editor's Picks</span>
-                    <h2 class="section-title">Featured <span class="gold-text">Premium</span> Prompts</h2>
-                    <p class="section-sub">Copy, paste, and watch the magic unfold. These three are fan favourites from our latest drop.</p>
-                </div>
+    .step-icon {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px dashed rgba(212, 175, 55, 0.4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+        color: var(--accent-gold);
+        transition: var(--transition);
+    }
 
-                <div class="feat-grid">
-                    <!-- Card 1 -->
-                    <article class="prompt-card fade-up">
-                        <div class="prompt-media">
-                            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop" alt="Woman in a purple Banarasi silk saree with gold border" loading="lazy">
-                            <span class="tool-tag"><i class="fa-solid fa-sailboat"></i> Midjourney v6</span>
-                            <span class="prompt-ratio">--ar 4:5</span>
-                        </div>
-                        <div class="prompt-body">
-                            <h3>The Banarasi Muse</h3>
-                            <p class="prompt-cat">Ethnic Fashion &amp; Bridal</p>
-                            <div class="code-box">
-                                <div class="code-head">
-                                    <div class="code-dots"><i></i><i></i><i></i></div>
-                                    <button class="copy-btn" type="button" aria-label="Copy prompt: The Banarasi Muse"><i class="fa-regular fa-copy"></i> <span>Copy</span></button>
-                                </div>
-                                <code>Editorial full-length portrait of a graceful Indian woman draped in a royal purple Banarasi silk saree with intricate zari gold borders, statement jhumkas, soft kohl eyes, standing against a seamless crimson studio backdrop, Vogue India cover style, Rembrandt lighting, shot on Hasselblad H6D, 85mm, ultra-detailed fabric texture, cinematic color grading --ar 4:5 --style raw --v 6</code>
-                            </div>
-                        </div>
-                    </article>
+    .step-card:hover .step-icon {
+        background: rgba(212, 175, 55, 0.1);
+        border-style: solid;
+    }
 
-                    <!-- Card 2 -->
-                    <article class="prompt-card fade-up" style="--d: 0.12s">
-                        <div class="prompt-media">
-                            <img src="https://images.unsplash.com/photo-1576487248805-cf45f6bcc67f?q=80&w=800&auto=format&fit=crop" alt="Taj Mahal at sunrise reflected in the long pool" loading="lazy">
-                            <span class="tool-tag"><i class="fa-brands fa-google"></i> Gemini</span>
-                            <span class="prompt-ratio">16:9</span>
-                        </div>
-                        <div class="prompt-body">
-                            <h3>Golden Hour at Agra</h3>
-                            <p class="prompt-cat">Incredible India Travel</p>
-                            <div class="code-box">
-                                <div class="code-head">
-                                    <div class="code-dots"><i></i><i></i><i></i></div>
-                                    <button class="copy-btn" type="button" aria-label="Copy prompt: Golden Hour at Agra"><i class="fa-regular fa-copy"></i> <span>Copy</span></button>
-                                </div>
-                                <code>Create a breathtaking wide-angle photograph of the Taj Mahal at sunrise, perfect symmetrical reflection in the long marble pool, soft peach and lavender sky, light mist over the Mughal gardens, a lone traveller in a saffron shawl in the foreground, National Geographic travel photography, 24mm lens, HDR, crisp details, warm golden hour glow, 16:9 aspect ratio</code>
-                            </div>
-                        </div>
-                    </article>
+    .step-number {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 24px;
+        height: 24px;
+        background: var(--accent-gold);
+        color: var(--bg-color);
+        border-radius: 50%;
+        font-size: 0.75rem;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
-                    <!-- Card 3 -->
-                    <article class="prompt-card fade-up" style="--d: 0.24s">
-                        <div class="prompt-media">
-                            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?q=80&w=800&auto=format&fit=crop" alt="Bowls of Indian curry and steamed basmati rice" loading="lazy">
-                            <span class="tool-tag"><i class="fa-solid fa-palette"></i> Leonardo AI</span>
-                            <span class="prompt-ratio">1:1</span>
-                        </div>
-                        <div class="prompt-body">
-                            <h3>Royal Thali Spread</h3>
-                            <p class="prompt-cat">Desi Food &amp; Culinary</p>
-                            <div class="code-box">
-                                <div class="code-head">
-                                    <div class="code-dots"><i></i><i></i><i></i></div>
-                                    <button class="copy-btn" type="button" aria-label="Copy prompt: Royal Thali Spread"><i class="fa-regular fa-copy"></i> <span>Copy</span></button>
-                                </div>
-                                <code>Top-down food photography of a lavish Indian royal thali on a hammered brass plate: butter chicken, dal makhani, paneer tikka, saffron basmati rice, garlic naan, gulab jamun and mint chutney in copper katoris, on a dark carved teak table with marigold petals and a lit diya, moody chiaroscuro lighting, steam rising, Michelin-star plating, 100mm macro, hyper-realistic, 1:1</code>
-                            </div>
-                        </div>
-                    </article>
-                </div>
+    .step-card h3 {
+        font-family: var(--font-heading);
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
 
-                <div class="feat-cta fade-up">
-                    <a href="#free-pdf" class="btn btn-outline">Unlock 50 More Prompts Free <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-            </div>
-        </section>
+    .step-card p {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
 
-        <!-- ================= HOW TO USE ================= -->
-        <section class="section" id="how-to-use">
-            <div class="container">
-                <div class="section-head fade-up">
-                    <span class="eyebrow">Simple Process</span>
-                    <h2 class="section-title">How to <span class="gold-text">Use</span></h2>
-                    <p class="section-sub">Three effortless steps stand between you and a gallery-worthy masterpiece.</p>
-                </div>
+    /* --- Newsletter Section --- */
+    .newsletter-section {
+        padding: 50px 5% 100px;
+        background: var(--bg-color);
+        position: relative;
+        z-index: 2;
+    }
 
-                <div class="steps">
-                    <div class="step fade-up">
-                        <div class="step-icon"><i class="fa-solid fa-hand-pointer"></i><span class="step-num">1</span></div>
-                        <h3>Choose</h3>
-                        <p>Browse 15 signature categories and pick the desi vibe that matches your vision.</p>
-                    </div>
-                    <div class="step fade-up" style="--d: 0.12s">
-                        <div class="step-icon"><i class="fa-regular fa-copy"></i><span class="step-num">2</span></div>
-                        <h3>Copy</h3>
-                        <p>Hit the copy button to grab the fully optimised, tested prompt in a single click.</p>
-                    </div>
-                    <div class="step fade-up" style="--d: 0.24s">
-                        <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i><span class="step-num">3</span></div>
-                        <h3>Generate</h3>
-                        <p>Paste into Midjourney, Gemini, DALL·E or Leonardo and watch your art come alive.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+    .newsletter-container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: linear-gradient(180deg, rgba(30, 30, 30, 0.8) 0%, rgba(15, 15, 15, 0.9) 100%);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        border-radius: 30px;
+        padding: 60px 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+    }
 
-        <!-- ================= FREE PDF ================= -->
-        <section class="section" id="free-pdf">
-            <div class="container">
-                <div class="pdf-box fade-up">
-                    <i class="fa-solid fa-dharmachakra pdf-mandala" aria-hidden="true"></i>
-                    <div class="pdf-content">
-                        <span class="eyebrow">Free Download</span>
-                        <h2>Get the Free <span class="gold-text">50-Prompt</span> PDF</h2>
-                        <p>Our most-loved prompts, beautifully packaged in a premium PDF — delivered straight to your inbox.</p>
-                        <ul class="pdf-perks">
-                            <li><i class="fa-solid fa-check"></i> 50 hand-picked, tested premium prompts</li>
-                            <li><i class="fa-solid fa-check"></i> Sample outputs for every prompt</li>
-                            <li><i class="fa-solid fa-check"></i> Pro tips for lighting, lenses &amp; styles</li>
-                        </ul>
-                    </div>
+    .newsletter-glow {
+        position: absolute;
+        top: -100px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 400px;
+        height: 300px;
+        background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+        pointer-events: none;
+    }
 
-                    <form class="pdf-form" id="pdfForm" novalidate>
-                        <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <div class="input-wrap">
-                                <i class="fa-regular fa-user"></i>
-                                <input type="text" id="name" name="name" placeholder="e.g. Aarav Sharma" autocomplete="name" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <div class="input-wrap">
-                                <i class="fa-regular fa-envelope"></i>
-                                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
-                            </div>
-                        </div>
-                        <button type="submit" class="btn btn-gold">Send Me the PDF <i class="fa-solid fa-paper-plane"></i></button>
-                        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
-                        <p class="form-note"><i class="fa-solid fa-lock"></i>No spam, ever. Unsubscribe anytime.</p>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
+    .pdf-badge {
+        width: 70px;
+        height: 90px;
+        background: var(--accent-gradient);
+        border-radius: 8px;
+        margin: 0 auto 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: #111;
+        box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+        position: relative;
+    }
+    .pdf-badge::after {
+        content: ''; position: absolute; top: 0; right: 0;
+        border-width: 0 15px 15px 0; border-style: solid;
+        border-color: transparent rgba(10, 10, 10, 0.3) transparent transparent;
+    }
+    .pdf-badge strong { font-size: 1.6rem; font-family: var(--font-heading); line-height: 1; }
+    .pdf-badge span { font-size: 0.55rem; font-weight: 700; letter-spacing: 1px; }
 
-    <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#home" class="logo">
-                        <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
-                        <span>Desi Prompt <em>Studio</em></span>
-                    </a>
-                    <p>Premium, tested AI image prompts celebrating the richness of Indian culture, fashion, festivals and heritage.</p>
-                    <div class="socials">
-                        <a href="https://facebook.com/DesiPromptStudio" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="mailto:brandconnect.creator@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
-                    </div>
-                </div>
+    .newsletter-desc {
+        color: var(--text-secondary);
+        font-size: 1.05rem;
+        max-width: 600px;
+        margin: 0 auto 25px;
+    }
 
-                <div>
-                    <h4>Explore</h4>
-                    <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#categories">Categories</a></li>
-                        <li><a href="#featured">Featured Prompts</a></li>
-                        <li><a href="#how-to-use">How to Use</a></li>
-                        <li><a href="#free-pdf">Free PDF</a></li>
-                    </ul>
-                </div>
+    .newsletter-features {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-bottom: 35px;
+        flex-wrap: wrap;
+    }
 
-                <div>
-                    <h4>Popular</h4>
-                    <ul class="footer-links">
-                        <li><a href="#categories">Cinematic Indian Couple</a></li>
-                        <li><a href="#categories">Royal Desi &amp; Maharaja</a></li>
-                        <li><a href="#categories">Ethnic Fashion &amp; Bridal</a></li>
-                        <li><a href="#categories">Bollywood &amp; Retro Poster</a></li>
-                        <li><a href="#categories">Trending Holi &amp; Diwali</a></li>
-                    </ul>
-                </div>
+    .newsletter-features li {
+        font-size: 0.9rem;
+        color: var(--text-primary);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .newsletter-features i { color: var(--accent-gold); font-size: 0.8rem; }
 
-                <div>
-                    <h4>Get in Touch</h4>
-                    <div class="contact-item">
-                        <i class="fa-regular fa-envelope"></i>
-                        <div>
-                            <small>Email</small>
-                            <a href="mailto:brandconnect.creator@gmail.com">brandconnect.creator@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-brands fa-facebook-f"></i>
-                        <div>
-                            <small>Facebook</small>
-                            <a href="https://facebook.com/DesiPromptStudio" target="_blank" rel="noopener noreferrer">facebook.com/DesiPromptStudio</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    .newsletter-form {
+        display: flex;
+        gap: 15px;
+        max-width: 750px;
+        margin: 0 auto 20px;
+    }
 
-            <div class="footer-bottom">
-                <p>© 2027 Desi Prompt Studio. All rights reserved.</p>
-                <span>Crafted with <i class="fa-solid fa-heart"></i> for desi creators</span>
+    .input-group {
+        position: relative;
+        flex: 1;
+    }
+
+    .input-group i {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text-secondary);
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 16px 20px 16px 45px;
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(0, 0, 0, 0.4);
+        color: var(--text-primary);
+        font-family: var(--font-body);
+        font-size: 0.95rem;
+        outline: none;
+        transition: var(--transition);
+    }
+
+    .input-group input:focus {
+        border-color: var(--accent-gold);
+        background: rgba(0, 0, 0, 0.6);
+    }
+
+    .newsletter-form .btn-primary {
+        border: none;
+        cursor: none;
+        white-space: nowrap;
+    }
+
+    .privacy-note {
+        font-size: 0.8rem;
+        color: var(--text-secondary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    /* Mobile Fix */
+    @media (max-width: 768px) {
+        .newsletter-container { padding: 40px 20px; border-radius: 20px; margin: 0 10px; }
+        .newsletter-form { flex-direction: column; }
+        .newsletter-features { flex-direction: column; align-items: center; gap: 10px; }
+        .newsletter-form .btn-primary { width: 100%; justify-content: center; }
+    }
+</style>
+
+    <!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: Brand -->
+        <div class="footer-col brand-col">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Desi<span>Prompt</span>
+            </a>
+            <p class="footer-desc">Premium AI prompts that celebrate the colour, culture and craft of India — made for creators, brands and dreamers.</p>
+            <div class="footer-socials">
+                <a href="https://facebook.com/DesiPromptStudio" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="mailto:brandconnect.creator@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
             </div>
         </div>
-    </footer>
 
-    <button class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
-    <div class="toast" id="toast" role="status" aria-live="polite"><i class="fa-solid fa-circle-check"></i> <span>Prompt copied to clipboard!</span></div>
+        <!-- Column 2: Explore -->
+        <div class="footer-col">
+            <h4>EXPLORE</h4>
+            <ul class="footer-links">
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#featured">Featured Prompts</a></li>
+                <li><a href="#how-to">How to Use</a></li>
+                <li><a href="#newsletter">Free 50-Prompt PDF</a></li>
+            </ul>
+        </div>
 
-    <script>
-        (function () {
-            'use strict';
+        <!-- Column 3: Popular -->
+        <div class="footer-col">
+            <h4>POPULAR</h4>
+            <ul class="footer-links">
+                <li><a href="prompts/indian-couple/index.html">Cinematic Couple</a></li>
+                <li><a href="prompts/ethnic-fashion/index.html">Ethnic & Bridal</a></li>
+                <li><a href="prompts/bollywood-style/index.html">Bollywood Poster</a></li>
+                <li><a href="prompts/festivals/index.html">Holi & Diwali</a></li>
+            </ul>
+        </div>
 
-            /* ---------- Categories data ---------- */
-            const categories = [
-                { icon: 'fa-heart', title: 'Cinematic Indian Couple', desc: 'Golden-hour pre-wedding frames, monsoon romance and film-still drama.' },
-                { icon: 'fa-bag-shopping', title: 'Business & Product Shots', desc: 'Studio-grade packshots and ad creatives for D2C brands and sellers.' },
-                { icon: 'fa-paw', title: 'Sheru Bhai Character', desc: 'Our swaggering desi lion mascot in consistent, meme-ready scenes.' },
-                { icon: 'fa-fire-flame-curved', title: 'Trending Holi & Diwali', desc: 'Gulaal splashes, diya-lit portraits and festive greetings that go viral.' },
-                { icon: 'fa-crown', title: 'Royal Desi & Maharaja', desc: 'Palace interiors, jewelled turbans and regal oil-painting portraits.' },
-                { icon: 'fa-camera-retro', title: 'Casual Desi & Street Style', desc: 'Chai-tapri candids, metro fits and effortless insta-ready looks.' },
-                { icon: 'fa-gem', title: 'Ethnic Fashion & Bridal', desc: 'Banarasi silks, lehengas and couture bridal editorials.' },
-                { icon: 'fa-briefcase', title: 'Corporate & Modern Desi', desc: 'LinkedIn headshots, founder portraits and indo-western power looks.' },
-                { icon: 'fa-film', title: 'Bollywood & Retro Poster', desc: 'Hand-painted 70s posters, filmy title cards and vintage grain.' },
-                { icon: 'fa-bowl-food', title: 'Desi Food & Culinary', desc: 'Steaming thalis, street-food close-ups and menu-worthy plating.' },
-                { icon: 'fa-train', title: 'Incredible India Travel', desc: 'Himalayan toy trains, Jaipur forts, Kerala backwaters and ghats.' },
-                { icon: 'fa-dharmachakra', title: 'Mandala & Abstract Fusion', desc: 'Sacred geometry, rangoli patterns and gold-leaf abstract art.' },
-                { icon: 'fa-children', title: 'Desi Kids & Family', desc: 'Heartwarming family portraits, festive kids and joint-family moments.' },
-                { icon: 'fa-ring', title: 'Indian Jewelry & Accessories', desc: 'Kundan, polki and temple jewellery in luxurious macro detail.' },
-                { icon: 'fa-leaf', title: 'Ayurveda & Wellness', desc: 'Herbal rituals, yoga at dawn and serene spa-inspired visuals.' }
-            ];
+        <!-- Column 4: Contact -->
+        <div class="footer-col contact-col">
+            <h4>GET IN TOUCH</h4>
+            <ul class="footer-contact-list">
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:brandconnect.creator@gmail.com">brandconnect.creator@gmail.com</a>
+                </li>
+                <li>
+                    <i class="fa-brands fa-facebook"></i>
+                    <a href="https://facebook.com/DesiPromptStudio" target="_blank">facebook.com/DesiPromptStudio</a>
+                </li>
+                <li>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/918723018159" target="_blank">Chat on WhatsApp</a>
+                </li>
+            </ul>
+        </div>
+    </div>
 
-            const grid = document.getElementById('catGrid');
-            const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-            grid.innerHTML = categories.map((c, i) => `
-                <article class="cat-card fade-up" style="--d:${(i % 3) * 0.1}s">
-                    <span class="cat-num">${String(i + 1).padStart(2, '0')}</span>
-                    <div class="cat-icon"><i class="fa-solid ${c.icon}"></i></div>
-                    <h3>${esc(c.title)}</h3>
-                    <p>${esc(c.desc)}</p>
-                    <a href="#featured" class="cat-link">View Prompts <i class="fa-solid fa-arrow-right"></i></a>
-                </article>`).join('');
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2027 Desi Prompt Studio. All rights reserved.</p>
+    </div>
+</footer>
 
-            /* Card spotlight follows cursor */
-            grid.addEventListener('pointermove', (e) => {
-                const card = e.target.closest('.cat-card');
-                if (!card) return;
-                const r = card.getBoundingClientRect();
-                card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-                card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-            });
+<style>
+    /* --- Footer Styles --- */
+    .footer {
+        background: #050505; /* Thoda aur dark background footer ke liye */
+        padding: 80px 5% 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        position: relative;
+        z-index: 2;
+    }
 
-            /* ---------- Navbar: scroll state + mobile menu ---------- */
-            const navbar = document.getElementById('navbar');
-            const hamburger = document.getElementById('hamburger');
-            const navLinks = document.getElementById('navLinks');
-            const backTop = document.getElementById('backTop');
+    .footer-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 40px;
+        margin-bottom: 60px;
+    }
 
-            const setMenu = (open) => {
-                navLinks.classList.toggle('open', open);
-                hamburger.classList.toggle('open', open);
-                hamburger.setAttribute('aria-expanded', String(open));
-                hamburger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-                document.body.style.overflow = open ? 'hidden' : '';
-            };
-            hamburger.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
-            navLinks.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
-            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
-            window.addEventListener('resize', () => { if (window.innerWidth > 991) setMenu(false); });
+    .brand-col .logo {
+        font-family: var(--font-heading);
+        font-size: 1.6rem;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .brand-col .logo i { color: var(--accent-gold); }
+    .brand-col .logo span { color: var(--accent-gold); }
 
-            const onScroll = () => {
-                const y = window.scrollY;
-                navbar.classList.toggle('scrolled', y > 30);
-                backTop.classList.toggle('show', y > 700);
-            };
-            window.addEventListener('scroll', onScroll, { passive: true });
-            onScroll();
-            backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    .footer-desc {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.7;
+        margin-bottom: 25px;
+        max-width: 300px;
+    }
 
-            /* Active link highlighting */
-            const sections = ['home', 'categories', 'featured', 'how-to-use', 'free-pdf'].map((id) => document.getElementById(id));
-            const linkFor = (id) => navLinks.querySelector(`a[href="#${id}"]:not(.btn)`);
-            const spy = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        navLinks.querySelectorAll('a.active').forEach((a) => a.classList.remove('active'));
-                        const l = linkFor(entry.target.id);
-                        if (l) l.classList.add('active');
-                    }
+    .footer-socials {
+        display: flex;
+        gap: 15px;
+    }
+    .footer-socials a {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--text-primary);
+        transition: var(--transition);
+    }
+    .footer-socials a:hover {
+        background: var(--accent-gold);
+        color: var(--bg-color);
+        transform: translateY(-3px);
+        border-color: var(--accent-gold);
+    }
+
+    .footer-col h4 {
+        font-family: var(--font-body);
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-links a {
+        color: var(--text-primary);
+        font-size: 0.95rem;
+        transition: var(--transition);
+        display: inline-block;
+    }
+    .footer-links a:hover {
+        color: var(--accent-gold);
+        transform: translateX(5px);
+    }
+
+    .footer-contact-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-contact-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        color: var(--text-primary);
+        font-size: 0.95rem;
+    }
+
+    .footer-contact-list i {
+        color: var(--accent-gold);
+        margin-top: 4px;
+        font-size: 1rem;
+    }
+
+    .footer-contact-list a {
+        color: var(--text-primary);
+        transition: var(--transition);
+        word-break: break-all;
+    }
+    .footer-contact-list a:hover {
+        color: var(--accent-gold);
+    }
+
+    .footer-bottom {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding-top: 25px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        text-align: left;
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 992px) {
+        .footer-container {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .footer-container {
+            grid-template-columns: 1fr; /* Single column on mobile */
+            gap: 40px;
+            text-align: center;
+        }
+        .footer-desc { margin: 0 auto 25px; }
+        .footer-socials { justify-content: center; }
+        .footer-contact-list li { justify-content: center; }
+        .footer-bottom { text-align: center; }
+    }
+</style>
+
+    <!-- Core JavaScript Logic -->
+<script>
+    // 1. Preloader Hide Logic
+    window.addEventListener('load', () => {
+        const preloader = document.getElementById('preloader');
+        if (preloader) {
+            preloader.style.opacity = '0';
+            preloader.style.visibility = 'hidden';
+            setTimeout(() => {
+                preloader.style.display = 'none';
+            }, 600); // Match with CSS transition time
+        }
+    });
+
+    // 2. Custom Cursor Logic
+    const cursorDot = document.querySelector('.cursor-dot');
+    const cursorOutline = document.querySelector('.cursor-outline');
+
+    if (window.innerWidth > 768 && cursorDot && cursorOutline) {
+        window.addEventListener('mousemove', (e) => {
+            const posX = e.clientX;
+            const posY = e.clientY;
+
+            // Dot instant move
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+
+            // Outline smooth move
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 400, fill: "forwards" });
+        });
+
+        // Cursor Hover Effect
+        const hoverElements = document.querySelectorAll('a, button, .category-card, .prompt-card, .step-card, .input-group input');
+        hoverElements.forEach(el => {
+            el.addEventListener('mouseenter', () => cursorOutline.classList.add('hover-active'));
+            el.addEventListener('mouseleave', () => cursorOutline.classList.remove('hover-active'));
+        });
+    }
+
+    // 3. Navbar Scroll Effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // 4. Mobile Menu Toggle
+    const mobileBtn = document.querySelector('.mobile-menu-btn');
+    const closeBtn = document.querySelector('.close-menu');
+    const mobileMenu = document.querySelector('.mobile-menu-overlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    if (mobileBtn && closeBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.add('active'));
+        closeBtn.addEventListener('click', () => mobileMenu.classList.remove('active'));
+        
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.remove('active'));
+        });
+    }
+
+    // 5. Smooth Scrolling for Anchor Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                const headerOffset = 80; 
+                const elementPosition = targetElement.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
                 });
-            }, { rootMargin: '-45% 0px -50% 0px' });
-            sections.forEach((s) => s && spy.observe(s));
+            }
+        });
+    });
+</script>
 
-            /* ---------- Fade-up on scroll ---------- */
-            const revealer = new IntersectionObserver((entries, obs) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        obs.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-            document.querySelectorAll('.fade-up').forEach((el) => revealer.observe(el));
+    <!-- Scroll Reveal Animations CSS -->
+<style>
+    /* Base class for hidden elements */
+    .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
 
-            /* ---------- Copy buttons ---------- */
-            const toast = document.getElementById('toast');
-            let toastTimer;
-            const showToast = (msg) => {
-                toast.querySelector('span').textContent = msg;
-                toast.classList.add('show');
-                clearTimeout(toastTimer);
-                toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
-            };
+    /* Active class when element enters screen */
+    .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
 
-            const fallbackCopy = (text) => {
-                const ta = document.createElement('textarea');
-                ta.value = text;
-                ta.setAttribute('readonly', '');
-                ta.style.position = 'fixed';
-                ta.style.opacity = '0';
-                document.body.appendChild(ta);
-                ta.select();
-                let ok = false;
-                try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
-                document.body.removeChild(ta);
-                return ok;
-            };
+    /* Staggered delays for grid items */
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
 
-            document.querySelectorAll('.copy-btn').forEach((btn) => {
-                btn.addEventListener('click', async () => {
-                    const text = btn.closest('.code-box').querySelector('code').innerText.trim();
-                    let ok = false;
-                    try {
-                        if (navigator.clipboard && window.isSecureContext) {
-                            await navigator.clipboard.writeText(text);
-                            ok = true;
-                        } else {
-                            ok = fallbackCopy(text);
-                        }
-                    } catch (err) {
-                        ok = fallbackCopy(text);
-                    }
+    /* --- Floating Buttons Styles --- */
+    .floating-actions {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        z-index: 999;
+    }
 
-                    const label = btn.querySelector('span');
-                    const icon = btn.querySelector('i');
-                    if (ok) {
-                        btn.classList.add('copied');
-                        label.textContent = 'Copied!';
-                        icon.className = 'fa-solid fa-check';
-                        showToast('Prompt copied to clipboard!');
-                    } else {
-                        label.textContent = 'Failed';
-                        showToast('Copy failed — please select the text manually.');
-                    }
-                    clearTimeout(btn._t);
-                    btn._t = setTimeout(() => {
-                        btn.classList.remove('copied');
-                        label.textContent = 'Copy';
-                        icon.className = 'fa-regular fa-copy';
-                    }, 2000);
-                });
-            });
+    .float-btn {
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.6rem;
+        color: white;
+        border: none;
+        cursor: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        text-decoration: none;
+    }
 
-            /* ---------- Free PDF form ---------- */
-            const form = document.getElementById('pdfForm');
-            const msg = document.getElementById('formMsg');
-            const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    /* WhatsApp Button */
+    .whatsapp-btn {
+        background-color: #25D366;
+    }
+    .whatsapp-btn:hover {
+        background-color: #128C7E;
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 15px 25px rgba(37, 211, 102, 0.4);
+    }
 
-            form.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const nameEl = form.querySelector('#name');
-                const emailEl = form.querySelector('#email');
-                const name = nameEl.value.trim();
-                const email = emailEl.value.trim();
+    /* Scroll to Top Button */
+    .scroll-top-btn {
+        background: var(--surface-light);
+        color: var(--accent-gold);
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px);
+    }
+    .scroll-top-btn.visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+    .scroll-top-btn:hover {
+        background: var(--accent-gold);
+        color: var(--bg-color);
+        transform: translateY(-5px);
+        box-shadow: 0 15px 25px rgba(212, 175, 55, 0.3);
+    }
 
-                nameEl.classList.toggle('invalid', !name);
-                emailEl.classList.toggle('invalid', !emailRe.test(email));
+    @media (max-width: 768px) {
+        .floating-actions { bottom: 20px; right: 20px; }
+        .float-btn { width: 50px; height: 50px; font-size: 1.4rem; cursor: auto; }
+    }
+</style>
 
-                msg.className = 'form-msg';
-                void msg.offsetWidth;
+<!-- Floating Action Buttons -->
+<div class="floating-actions">
+    <!-- WhatsApp Button (Apna number 91XXXXXXXXXX ki jagah daalein) -->
+    <a href="https://wa.me/918723018159?text=Hi%20Desi%20Prompt%20Studio,%20I%20need%20help!" class="float-btn whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <!-- Scroll to Top Button -->
+    <button class="float-btn scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</div>
 
-                if (!name || !emailRe.test(email)) {
-                    msg.textContent = !name ? 'Please enter your name.' : 'Please enter a valid email address.';
-                    msg.classList.add('show', 'error');
-                    (!name ? nameEl : emailEl).focus();
-                    return;
-                }
+<script>
+    // 1. Scroll Reveal Animation Logic
+    const revealElements = document.querySelectorAll('.reveal');
 
-                const btn = form.querySelector('button[type="submit"]');
-                btn.disabled = true;
-                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target); // Ek baar animate hone ke baad observe band
+            }
+        });
+    }, {
+        root: null,
+        threshold: 0.15, // 15% visible hone par animate hoga
+        rootMargin: "0px 0px -50px 0px" 
+    });
 
-                setTimeout(() => {
-                    msg.textContent = `Thank you, ${name.split(' ')[0]}! Your free 50-Prompt PDF is on its way to ${email}.`;
-                    msg.classList.add('show', 'success');
-                    form.reset();
-                    btn.disabled = false;
-                    btn.innerHTML = 'Send Me the PDF <i class="fa-solid fa-paper-plane"></i>';
-                }, 900);
-            });
+    revealElements.forEach(el => revealObserver.observe(el));
 
-            form.querySelectorAll('input').forEach((inp) => inp.addEventListener('input', () => inp.classList.remove('invalid')));
-        })();
-    </script>
+    // Stagger effect for Category Cards (line by line appearance)
+    document.querySelectorAll('.category-card').forEach((card, index) => {
+        if (index % 3 === 1) card.classList.add('reveal-delay-1');
+        if (index % 3 === 2) card.classList.add('reveal-delay-2');
+    });
+
+    // 2. Scroll to Top Button Logic
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+            scrollTopBtn.classList.add('visible');
+        } else {
+            scrollTopBtn.classList.remove('visible');
+        }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script>
+
+    <!-- FAQ Section -->
+<section class="faq-section" id="faq">
+    <div class="section-header reveal">
+        <span class="section-subtitle">NEED HELP?</span>
+        <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="section-desc">Everything you need to know about using our prompts, AI tools, and commercial rights.</p>
+    </div>
+
+    <div class="faq-container reveal">
+        <!-- FAQ Item 1 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Are these AI prompts completely free to use?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Yes, 100% free! We believe in empowering creators. You don't need to sign up, create an account, or pay any hidden fees to copy and use our prompts on this website.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Which AI image generators work best with these prompts?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Our prompts are highly tested and optimized for <strong>Midjourney (V6)</strong>, <strong>DALL-E 3 (ChatGPT Plus)</strong>, <strong>Gemini (Nano Banana)</strong>, and <strong>Leonardo.Ai</strong>. While they can work on Stable Diffusion, you might need to tweak the parameters slightly.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I use the generated images for commercial purposes?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Absolutely, but it depends on the AI tool you are using. For example, Midjourney paid users get commercial rights, while DALL-E 3 allows commercial use. Always check the Terms of Service of the specific AI generator you are using. We provide the prompts; you own the output!</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Why are Indian-specific prompts necessary?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Generic AI prompts often generate Westernized features, incorrect traditional attire, or inaccurate cultural settings (like wrong jewelry or lighting). Our prompts are specifically engineered to capture authentic Indian skin tones, Banarasi silks, and traditional festival aesthetics accurately.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                How often do you add new prompts?
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+                <p>We add new prompts every week. During major Indian festivals like Diwali, Holi, Navratri, and wedding seasons, we drop special premium packs. Subscribe to our newsletter to get the latest drops directly in your inbox.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* --- FAQ Section Styles --- */
+    .faq-section {
+        padding: 100px 5%;
+        background: var(--surface-color);
+        position: relative;
+        z-index: 2;
+    }
+
+    .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .faq-item {
+        background: var(--bg-color);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: var(--transition);
+    }
+
+    .faq-item:hover {
+        border-color: rgba(212, 175, 55, 0.3);
+    }
+
+    .faq-question {
+        width: 100%;
+        text-align: left;
+        background: transparent;
+        border: none;
+        padding: 25px 30px;
+        font-family: var(--font-body);
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: var(--text-primary);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: none;
+        transition: var(--transition);
+    }
+
+    .faq-question:hover {
+        color: var(--accent-gold);
+    }
+
+    .faq-question i {
+        color: var(--accent-gold);
+        font-size: 1rem;
+        transition: transform 0.3s ease;
+    }
+
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+        padding: 0 30px;
+        background: rgba(255, 255, 255, 0.01);
+    }
+
+    .faq-answer p {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.7;
+        padding-bottom: 25px;
+    }
+
+    /* Active State Styles */
+    .faq-item.active {
+        border-color: rgba(212, 175, 55, 0.5);
+        background: linear-gradient(180deg, rgba(212, 175, 55, 0.03) 0%, var(--bg-color) 100%);
+    }
+
+    .faq-item.active .faq-question {
+        color: var(--accent-gold);
+    }
+
+    .faq-item.active .faq-question i {
+        transform: rotate(180deg); /* Arrow points up */
+    }
+
+    .faq-item.active .faq-answer {
+        max-height: 300px; /* Adjust based on content */
+        padding-top: 5px;
+    }
+
+    @media (max-width: 768px) {
+        .faq-question { padding: 20px; font-size: 1rem; }
+        .faq-answer { padding: 0 20px; }
+        .faq-answer p { padding-bottom: 20px; }
+    }
+</style>
+
+<script>
+    // FAQ Accordion Logic
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        
+        question.addEventListener('click', () => {
+            // Close other open FAQs (Optional: remove this block if you want multiple open at once)
+            const currentlyActive = document.querySelector('.faq-item.active');
+            if (currentlyActive && currentlyActive !== item) {
+                currentlyActive.classList.remove('active');
+            }
+
+            // Toggle current FAQ
+            item.classList.toggle('active');
+        });
+    });
+</script>
+
+    <!-- ========================================== -->
+    <!-- END OF FILE - WEBSITE COMPLETE -->
+    <!-- ========================================== -->
+    
 </body>
 </html>
